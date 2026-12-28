@@ -125,6 +125,7 @@ def quality_report(long: pd.DataFrame) -> pd.DataFrame:
 MODEL_VERSION = "astur-air-1.0.0"
 HORIZONS = (1, 3, 6)
 MODEL_NAMES = ("linear_regression", "random_forest")
+MIN_FORECAST_COMPLETE_ROWS = 60
 
 
 def make_supervised_frame(series: pd.Series, horizon: int) -> pd.DataFrame:
@@ -172,38 +173,39 @@ def build_forecasts(
                 if column not in {"target", "target_date", "seasonal_naive"}
             ]
             complete = frame.dropna(subset=feature_columns + ["target", "target_date", "seasonal_naive"])
-            if len(complete) >= 60:
-                test_origins = complete.index[-min(24, len(complete) // 3):]
-                for origin in test_origins:
-                    train = walk_forward_training_rows(complete, origin)
-                    if len(train) < 48:
-                        continue
-                    test = complete.loc[origin]
-                    common = {
-                        "station_id": station_id,
-                        "station": station_name,
-                        "horizon_months": horizon,
-                        "origin_date": origin,
-                        "target_date": test["target_date"],
-                        "actual_pm10": test["target"],
-                    }
+            if len(complete) < MIN_FORECAST_COMPLETE_ROWS:
+                continue
+            test_origins = complete.index[-min(24, len(complete) // 3):]
+            for origin in test_origins:
+                train = walk_forward_training_rows(complete, origin)
+                if len(train) < 48:
+                    continue
+                test = complete.loc[origin]
+                common = {
+                    "station_id": station_id,
+                    "station": station_name,
+                    "horizon_months": horizon,
+                    "origin_date": origin,
+                    "target_date": test["target_date"],
+                    "actual_pm10": test["target"],
+                }
+                prediction_rows.append({
+                    **common,
+                    "model": "naive_estacional",
+                    "predicted_pm10": test["seasonal_naive"],
+                })
+                for model_name in MODEL_NAMES:
+                    model = (
+                        LinearRegression() if model_name == "linear_regression"
+                        else RandomForestRegressor(n_estimators=80, random_state=42, n_jobs=-1)
+                    )
+                    model.fit(train[feature_columns], train["target"])
+                    predicted = float(model.predict(test[feature_columns].to_frame().T)[0])
                     prediction_rows.append({
                         **common,
-                        "model": "naive_estacional",
-                        "predicted_pm10": test["seasonal_naive"],
+                        "model": model_name,
+                        "predicted_pm10": predicted,
                     })
-                    for model_name in MODEL_NAMES:
-                        model = (
-                            LinearRegression() if model_name == "linear_regression"
-                            else RandomForestRegressor(n_estimators=80, random_state=42, n_jobs=-1)
-                        )
-                        model.fit(train[feature_columns], train["target"])
-                        predicted = float(model.predict(test[feature_columns].to_frame().T)[0])
-                        prediction_rows.append({
-                            **common,
-                            "model": model_name,
-                            "predicted_pm10": predicted,
-                        })
 
             forecast_origins = frame.dropna(
                 subset=feature_columns + ["seasonal_naive"]

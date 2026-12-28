@@ -11,7 +11,7 @@ from src.data_processing.pipeline import (
 
 
 class ModelEvaluationTests(unittest.TestCase):
-    def test_forecasts_are_generated_for_every_station_in_the_dataset(self):
+    def test_forecasts_are_not_generated_for_stations_with_too_few_complete_rows(self):
         dates = pd.date_range("2000-01-01", periods=96, freq="MS")
         long = pd.concat([
             pd.DataFrame({
@@ -32,16 +32,11 @@ class ModelEvaluationTests(unittest.TestCase):
 
         _, forecasts = build_forecasts(long)
 
-        self.assertEqual(set(forecasts["station_id"]), {"station_a", "station_b", "station_c"})
+        self.assertEqual(set(forecasts["station_id"]), {"station_a", "station_b"})
         self.assertEqual(forecasts.groupby("station_id").size().to_dict(), {
             "station_a": 3,
             "station_b": 3,
-            "station_c": 3,
         })
-        self.assertTrue(
-            (forecasts.loc[forecasts["station_id"] == "station_c", "selected_model"]
-             == "naive_estacional").all()
-        )
 
     def test_features_only_use_data_at_or_before_the_forecast_origin(self):
         dates = pd.date_range("2000-01-01", periods=16, freq="MS")

@@ -123,6 +123,7 @@ function App() {
     [history],
   )
   const currentTrend = trends[0]
+  const forecastUnavailable = !stationLoading && forecasts.length === 0
   const latestPm10 = useMemo(
     () =>
       Object.fromEntries(
@@ -284,6 +285,12 @@ function App() {
                 <div className="station-stat"><span>Valid measurements</span><strong>{number(stations.find((station) => station.station_id === selectedStation)?.measurement_count, 0)}</strong></div>
                 <div className="station-stat"><span>Available period</span><strong className="date-range">{stations.find((station) => station.station_id === selectedStation)?.first_measurement ? `${month(stations.find((station) => station.station_id === selectedStation)!.first_measurement)} — ${month(stations.find((station) => station.station_id === selectedStation)!.last_measurement)}` : '—'}</strong></div>
               </div>
+              {forecastUnavailable && (
+                <div className="station-callout forecast-warning" role="note">
+                  <div className="callout-icon"><AlertTriangle size={17} /></div>
+                  <p>This station has too few observations to generate reliable forecasts.</p>
+                </div>
+              )}
               <div className="station-callout">
                 <div className="callout-icon"><CircleHelp size={17} /></div>
                 <p>Coverage is calculated between the first and last observed month; it does not represent the official operating period.</p>
@@ -291,6 +298,7 @@ function App() {
             </article>
           </section>
 
+          {!stationLoading && forecasts.length > 0 && (
           <section className="panel forecast-panel" id="predictions">
             <div className="panel-heading">
               <div>
@@ -322,6 +330,7 @@ function App() {
             </div>
             <div className="forecast-disclaimer"><AlertTriangle size={14} /> Retrospective estimates; not observations or a health alert. Generated from the available CSV files.</div>
           </section>
+          )}
 
           <section className="analytics-grid" id="analytics">
             <article className="panel anomalies-panel">

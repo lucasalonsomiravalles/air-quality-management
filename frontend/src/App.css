@@ -636,6 +636,16 @@
   line-height: 1.55;
 }
 
+.station-callout.forecast-warning {
+  border-color: #6b4b29;
+  color: #e4b37d;
+  background: rgba(76, 48, 24, 0.32);
+}
+
+.station-callout.forecast-warning .callout-icon {
+  color: #e5a55f;
+}
+
 .forecast-panel {
   margin-bottom: 15px;
   scroll-margin-top: 75px;
