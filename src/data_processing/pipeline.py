@@ -1,12 +1,7 @@
 from pathlib import Path
 
-import matplotlib
-
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import seaborn as sns
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.ensemble import IsolationForest
 from sklearn.linear_model import LinearRegression
@@ -18,8 +13,6 @@ ROOT = Path(__file__).resolve().parents[2]
 RAW_PATH = ROOT / "data" / "raw" / "pm10_asturias.xlsx"
 PROCESSED_DIR = ROOT / "data" / "processed"
 PREDICTIONS_DIR = ROOT / "data" / "predictions"
-REPORTS_DIR = ROOT / "reports"
-CHARTS_DIR = REPORTS_DIR / "charts"
 
 DISPLAY_NAMES = {
     "aviles_llano": "Avilés Llano",
@@ -76,10 +69,10 @@ def clean_long(frame: pd.DataFrame) -> pd.DataFrame:
     long["year"] = long["date"].dt.year
     long["month"] = long["date"].dt.month
     long["season"] = long["month"].map(
-        lambda month: "Invierno" if month in (12, 1, 2)
-        else "Primavera" if month in (3, 4, 5)
-        else "Verano" if month in (6, 7, 8)
-        else "Otoño"
+        lambda month: "Winter" if month in (12, 1, 2)
+        else "Spring" if month in (3, 4, 5)
+        else "Summer" if month in (6, 7, 8)
+        else "Autumn"
     )
     long["pm10"] = pd.to_numeric(long["pm10"], errors="coerce")
     return long.sort_values(["station", "date"], kind="stable").reset_index(drop=True)
@@ -92,7 +85,7 @@ def longest_missing_run(series: pd.Series) -> int:
     return int(longest) if pd.notna(longest) else 0
 
 
-def quality_report(long: pd.DataFrame, wide: pd.DataFrame) -> pd.DataFrame:
+def quality_report(long: pd.DataFrame) -> pd.DataFrame:
     rows = []
     for station_id, group in long.groupby("station_id"):
         available = group["pm10"].notna()
@@ -129,57 +122,6 @@ def quality_report(long: pd.DataFrame, wide: pd.DataFrame) -> pd.DataFrame:
     return report
 
 
-def make_charts(long: pd.DataFrame, quality: pd.DataFrame) -> None:
-    CHARTS_DIR.mkdir(parents=True, exist_ok=True)
-    sns.set_theme(style="darkgrid")
-
-    monthly = long.dropna(subset=["pm10"]).groupby("date", as_index=False)["pm10"].mean()
-    fig, ax = plt.subplots(figsize=(14, 5))
-    ax.plot(monthly["date"], monthly["pm10"], color="#2ca25f", linewidth=1.5)
-    ax.set(title="Media mensual de PM10 entre todas las estaciones", xlabel="Fecha", ylabel="PM10")
-    fig.tight_layout()
-    fig.savefig(CHARTS_DIR / "monthly_evolution.png", dpi=150)
-    plt.close(fig)
-
-    fig, ax = plt.subplots(figsize=(12, 8))
-    sns.barplot(data=quality, y="station", x="coverage_observed_pct", ax=ax, color="#4c78a8")
-    ax.set(title="Cobertura dentro del periodo observado", xlabel="Cobertura (%)", ylabel="")
-    ax.set_xlim(0, 105)
-    fig.tight_layout()
-    fig.savefig(CHARTS_DIR / "coverage_by_station.png", dpi=150)
-    plt.close(fig)
-
-    pivot = long.groupby(["month", "station"], as_index=False)["pm10"].mean().pivot(
-        index="month", columns="station", values="pm10"
-    )
-    fig, ax = plt.subplots(figsize=(12, 6))
-    sns.heatmap(pivot, ax=ax, cmap="YlOrRd", cbar_kws={"label": "PM10"})
-    ax.set(title="Promedio mensual por estación", xlabel="", ylabel="Mes")
-    ax.set_yticklabels([pd.Timestamp(2024, month, 1).strftime("%b") for month in range(1, 13)], rotation=0)
-    fig.tight_layout()
-    fig.savefig(CHARTS_DIR / "seasonality_heatmap.png", dpi=150)
-    plt.close(fig)
-
-    fig, ax = plt.subplots(figsize=(12, 6))
-    sns.boxplot(data=long.dropna(subset=["pm10"]), x="station", y="pm10", ax=ax, color="#72b7b2")
-    ax.tick_params(axis="x", rotation=60)
-    ax.set(title="Distribución de PM10 por estación", xlabel="", ylabel="PM10")
-    fig.tight_layout()
-    fig.savefig(CHARTS_DIR / "station_distributions.png", dpi=150)
-    plt.close(fig)
-
-    wide = long.pivot(index="date", columns="station", values="pm10")
-    fig, ax = plt.subplots(figsize=(12, 10))
-    sns.heatmap(wide.corr(min_periods=24), ax=ax, cmap="vlag", center=0, square=True,
-                cbar_kws={"label": "Correlación"})
-    ax.tick_params(axis="x", rotation=60)
-    ax.tick_params(axis="y", rotation=0)
-    ax.set(title="Correlación entre estaciones (meses coincidentes)")
-    fig.tight_layout()
-    fig.savefig(CHARTS_DIR / "station_correlations.png", dpi=150)
-    plt.close(fig)
-
-
 MODEL_VERSION = "astur-air-1.0.0"
 HORIZONS = (1, 3, 6)
 MODEL_NAMES = ("linear_regression", "random_forest")
@@ -211,7 +153,7 @@ def walk_forward_training_rows(frame: pd.DataFrame, origin: pd.Timestamp) -> pd.
 
 def build_forecasts(
     long: pd.DataFrame,
-) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
+) -> tuple[pd.DataFrame, pd.DataFrame]:
     prediction_rows = []
     forecast_rows = []
     generation_time = pd.Timestamp.now(tz="UTC").isoformat()
@@ -341,10 +283,10 @@ def build_forecasts(
                 "model_version": MODEL_VERSION,
                 "validation": "expanding_walk_forward_purged",
             })
-    return pd.DataFrame(metrics), pd.DataFrame(forecast_rows), predictions
+    return pd.DataFrame(metrics), pd.DataFrame(forecast_rows)
 
 
-def detect_anomalies(long: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+def detect_anomalies(long: pd.DataFrame) -> pd.DataFrame:
     records = []
     for station_id, group in long.dropna(subset=["pm10"]).groupby("station_id"):
         group = group.sort_values("date").copy()
@@ -388,17 +330,7 @@ def detect_anomalies(long: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
 
     scored = pd.concat(records, ignore_index=True)
     flagged = scored.loc[scored["any_anomaly_flag"]].copy()
-    methods = [
-        "iqr_global", "zscore_global_flag", "iqr_seasonal",
-        "zscore_seasonal_flag", "isolation_forest_flag",
-    ]
-    summary = scored.groupby(["station_id", "station"], as_index=False).agg(
-        measurements=("pm10", "size"),
-        flagged_months=("any_anomaly_flag", "sum"),
-        **{f"{method}_count": (method, "sum") for method in methods},
-    )
-    summary["flagged_pct"] = (summary["flagged_months"] / summary["measurements"] * 100).round(2)
-    return flagged, summary
+    return flagged
 
 
 def contiguous_observed_segments(series: pd.Series) -> list[pd.Series]:
@@ -446,12 +378,9 @@ def detect_mean_change_points(values: np.ndarray, min_size: int = 24) -> list[in
     return sorted(changes)
 
 
-def analyze_trends(long: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
+def analyze_trends(long: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     metrics = []
     break_rows = []
-    annual = long.dropna(subset=["pm10"]).groupby(
-        ["station_id", "station", "year"], as_index=False
-    )["pm10"].agg(mean_pm10="mean", std_pm10="std", measurements="count")
     for station_id, group in long.groupby("station_id"):
         series = group.dropna(subset=["pm10"]).set_index("date")["pm10"].sort_index()
         monthly_series = group.set_index("date")["pm10"].sort_index().asfreq("MS")
@@ -493,9 +422,7 @@ def analyze_trends(long: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, pd.D
                     "algorithm": "penalized_mean_shift_dynamic_programming",
                 })
     trend_frame = pd.DataFrame(metrics)
-    if not annual.empty:
-        annual = annual.sort_values(["station_id", "year"])
-    return trend_frame, pd.DataFrame(break_rows), annual
+    return trend_frame, pd.DataFrame(break_rows)
 
 
 def analyze_station_relationships(long: pd.DataFrame) -> pd.DataFrame:
@@ -538,71 +465,13 @@ def analyze_station_relationships(long: pd.DataFrame) -> pd.DataFrame:
     )
 
 
-def write_summary_report(long: pd.DataFrame, quality: pd.DataFrame, metrics: pd.DataFrame) -> None:
-    available = int(long["pm10"].notna().sum())
-    stations = int(long["station_id"].nunique())
-    top_stations = quality.nlargest(8, "coverage_observed_pct")
-    lines = [
-        "# Informe inicial de calidad y modelado PM10",
-        "",
-        "## Resumen",
-        "",
-        f"- Periodo: {long['date'].min():%Y-%m} a {long['date'].max():%Y-%m}.",
-        f"- Estaciones: {stations}.",
-        f"- Filas de la matriz larga: {len(long):,}.",
-        f"- Mediciones disponibles: {available:,}.",
-        f"- Mediciones ausentes: {int(long['pm10'].isna().sum()):,}.",
-        "- Los ausentes se mantienen como `NaN`; no se han imputado ni sustituido por cero.",
-        "",
-        "## Cobertura dentro del periodo observado",
-        "",
-    ]
-    for _, row in top_stations.iterrows():
-        lines.append(
-            f"- **{row['station']}**: {row['coverage_observed_pct']:.1f}% "
-            f"({row['measurement_count']} mediciones)."
-        )
-
-    lines += ["", "## Cobertura predictiva", "", f"Se generan previsiones para las {stations} estaciones disponibles. Gijón Lauredal utiliza el baseline estacional porque su serie aún no alcanza el mínimo requerido para entrenar modelos ML.", "",
-              "La evaluación predictiva actualizada y walk-forward está en `reports/02_model_evaluation_report.md`.", "",
-              "## Archivos generados", "",
-              "- `data/processed/pm10_clean.csv`",
-              "- `data/processed/pm10_wide.csv`",
-              "- `data/processed/data_quality_report.csv`",
-              "- `data/predictions/model_metrics.csv`",
-              "- `reports/charts/`"]
-    (REPORTS_DIR / "quality_report.md").write_text("\n".join(lines), encoding="utf-8")
-
-
-def write_advanced_reports(
+def write_outputs(
     metrics: pd.DataFrame,
-    predictions: pd.DataFrame,
     forecasts: pd.DataFrame,
-    anomalies: pd.DataFrame,
-    anomaly_summary: pd.DataFrame,
     trends: pd.DataFrame,
     breaks: pd.DataFrame,
-    annual: pd.DataFrame,
     relationships: pd.DataFrame,
 ) -> None:
-    REPORTS_DIR.mkdir(parents=True, exist_ok=True)
-    period_metrics = pd.DataFrame()
-    if not predictions.empty:
-        period_metrics = predictions.assign(
-            target_year=pd.to_datetime(predictions["target_date"]).dt.year
-        ).groupby(["station_id", "station", "horizon_months", "model", "target_year"]).apply(
-            lambda group: pd.Series({
-                "test_months": len(group),
-                "mae": mean_absolute_error(group["actual_pm10"], group["predicted_pm10"]),
-                "rmse": mean_squared_error(group["actual_pm10"], group["predicted_pm10"]) ** 0.5,
-                "r2": r2_score(group["actual_pm10"], group["predicted_pm10"])
-                if len(group) > 1 else np.nan,
-            }),
-            include_groups=False,
-        ).reset_index()
-        period_metrics.to_csv(PREDICTIONS_DIR / "model_metrics_by_period.csv", index=False)
-        predictions.to_csv(PREDICTIONS_DIR / "model_predictions_backtest.csv", index=False)
-
     for horizon in HORIZONS:
         forecasts.loc[forecasts["horizon_months"] == horizon].to_csv(
             PREDICTIONS_DIR / f"forecast_{horizon}m.csv", index=False
@@ -623,219 +492,36 @@ def write_advanced_reports(
         (compared["baseline_rmse"] - compared["rmse"]) / compared["baseline_rmse"] * 100
     )
     compared.to_csv(PREDICTIONS_DIR / "model_metrics.csv", index=False)
-    best_by_pair = compared.sort_values("mae").groupby(
-        ["station_id", "horizon_months"], as_index=False
-    ).first()
-    baseline_metrics = compared.loc[compared["model"] == "naive_estacional"]
-    improved_pairs = 0
-    for _, group in compared.groupby(["station_id", "horizon_months"]):
-        baseline_row = group.loc[group["model"] == "naive_estacional"].iloc[0]
-        improved_pairs += int(
-            ((group["model"] != "naive_estacional")
-             & (group["mae"] < baseline_row["mae"])
-             & (group["rmse"] < baseline_row["rmse"])).any()
-        )
-    negative_r2 = int((best_by_pair["r2"] < 0).sum())
-    pair_count = len(best_by_pair)
-    best_horizon = best_by_pair.groupby("horizon_months", as_index=False).agg(
-        mean_mae=("mae", "mean"), mean_rmse=("rmse", "mean")
-    )
-
-    lines = [
-        "# 02 · Informe de evaluación de modelos",
-        "",
-        "## Diseño de validación",
-        "",
-        "- Validación walk-forward expansiva: cada origen se evalúa cronológicamente.",
-        "- Horizonte 1, 3 y 6 meses, con hasta 24 orígenes recientes por estación.",
-        "- El entrenamiento en cada origen excluye toda muestra cuyo objetivo sea posterior al origen (`target_date <= origin_date`).",
-        "- Las variables se construyen únicamente con PM10 observado hasta el mes de origen; huecos no se imputan.",
-        "- Baseline: naive estacional alineado al mes objetivo (misma estación del año, 12 meses antes).",
-        "- MAE y RMSE son criterios primarios; R² es complementario y puede ser negativo.",
-        "",
-        "## Conclusión ejecutiva",
-        "",
-        f"Algún modelo ML supera al baseline simultáneamente en MAE y RMSE en "
-        f"{improved_pairs} de {pair_count} combinaciones estación-horizonte. "
-        f"Promedio baseline: MAE {baseline_metrics['mae'].mean():.2f}, "
-        f"RMSE {baseline_metrics['rmse'].mean():.2f}; promedio de los modelos "
-        f"con menor MAE por combinación: MAE {best_by_pair['mae'].mean():.2f}, "
-        f"RMSE {best_by_pair['rmse'].mean():.2f}.",
-        f"El R² del modelo con menor MAE es negativo en {negative_r2} de "
-        f"{pair_count} combinaciones. Por tanto, hay mejora sobre la referencia "
-        "estacional, pero la capacidad explicativa sigue siendo limitada y no "
-        "debe interpretarse como una predicción precisa en todos los casos.",
-        "",
-        "## Errores según horizonte y periodo",
-        "",
-        "| Horizonte | MAE medio del mejor modelo/estación | RMSE medio del mejor modelo/estación |",
-        "|---:|---:|---:|",
-    ]
-    for row in best_horizon.itertuples():
-        lines.append(
-            f"| {row.horizon_months} m | {row.mean_mae:.2f} | {row.mean_rmse:.2f} |"
-        )
-    lines += [
-        "",
-        "En promedio, el error aumenta ligeramente con el horizonte, pero la evolución no es uniforme entre estaciones. Los errores por año calendario están abajo; los años con pocos meses de prueba deben leerse con cautela.",
-        "",
-        "| Año objetivo | Modelo | MAE medio | RMSE medio | Meses evaluados (suma) |",
-        "|---:|---|---:|---:|---:|",
-    ]
-    if not period_metrics.empty:
-        annual_errors = period_metrics.groupby(
-            ["target_year", "model"], as_index=False
-        ).agg(
-            mean_mae=("mae", "mean"),
-            mean_rmse=("rmse", "mean"),
-            test_months=("test_months", "sum"),
-        )
-        for row in annual_errors.sort_values(["target_year", "mean_mae"]).itertuples():
-            lines.append(
-                f"| {row.target_year} | {row.model} | {row.mean_mae:.2f} | "
-                f"{row.mean_rmse:.2f} | {row.test_months} |"
-            )
-
-    lines += [
-        "",
-        "## Resultado por estación y horizonte",
-        "",
-        "| Estación | Horizonte | Mejor MAE | MAE | RMSE | R² | ¿Mejora ambas frente al baseline? |",
-        "|---|---:|---|---:|---:|---:|---|",
-    ]
-    for (station_id, horizon), group in compared.groupby(["station_id", "horizon_months"]):
-        best = group.sort_values("mae").iloc[0]
-        baseline_row = group.loc[group["model"] == "naive_estacional"].iloc[0]
-        improved = (
-            best["model"] != "naive_estacional"
-            and best["mae"] < baseline_row["mae"]
-            and best["rmse"] < baseline_row["rmse"]
-        )
-        lines.append(
-            f"| {best['station']} | {horizon} m | {best['model']} | "
-            f"{best['mae']:.2f} | {best['rmse']:.2f} | {best['r2']:.3f} | "
-            f"{'Sí' if improved else 'No'} |"
-        )
-    horizon_summary = compared.groupby(["horizon_months", "model"], as_index=False).agg(
-        mean_mae=("mae", "mean"), mean_rmse=("rmse", "mean")
-    )
-    lines += ["", "## Rendimiento agregado y horizonte", "",
-              "| Horizonte | Modelo | MAE medio | RMSE medio |",
-              "|---:|---|---:|---:|"]
-    for _, row in horizon_summary.sort_values(["horizon_months", "mean_mae"]).iterrows():
-        lines.append(
-            f"| {row['horizon_months']} m | {row['model']} | "
-            f"{row['mean_mae']:.2f} | {row['mean_rmse']:.2f} |"
-        )
-    lines += ["", "Las medias agregadas por algoritmo se muestran como referencia; la comparación entre horizontes debe considerar también la tabla anterior, que promedia el mejor modelo de cada estación.", "",
-              "## Fuga de información y orden temporal", "",
-              "El objetivo está fechado en `origin_date + horizonte`; los retardos y medias móviles terminan en el mes de origen. En cada iteración, las etiquetas de entrenamiento deben ser conocidas en el origen, y se excluye la observación de prueba del entrenamiento. Los CSV de predicciones permiten verificar `target_date > origin_date` y la cronología.",
-              "",
-              "## Selección de modelo para previsiones", "",
-              "Por estación y horizonte se selecciona un modelo ML solo si mejora simultáneamente MAE y RMSE del baseline en walk-forward. En otro caso se conserva el baseline. La selección utiliza estos mismos resultados de validación, por lo que son una estimación de selección y no un test independiente para la comparación final.",
-              "",
-              "Nota: la validación mide capacidad predictiva retrospectiva y no prueba causalidad ni garantiza el comportamiento futuro."]
-    (REPORTS_DIR / "02_model_evaluation_report.md").write_text("\n".join(lines), encoding="utf-8")
-
-    flagged_counts = anomaly_summary["flagged_months"].sum() if not anomaly_summary.empty else 0
-    top_anomaly_stations = anomaly_summary.sort_values("flagged_months", ascending=False).head(5)
-    lines = [
-        "# Informe de detección de anomalías",
-        "",
-        f"Se detectaron {len(anomalies)} meses con al menos un indicador activado "
-        f"({int(flagged_counts)} sumando conteos por estación; un mismo mes puede aparecer en varios métodos).",
-        "",
-        "Métodos: IQR global, z-score global (|z| ≥ 3), IQR por mes del año, z-score por mes del año e Isolation Forest con contaminación configurada al 3%.",
-        "Las anomalías son candidatas estadísticas, no confirmación de episodio real ni error instrumental.",
-        "",
-        "Estaciones con más meses marcados:",
-    ]
-    lines.extend(f"- {row.station}: {int(row.flagged_months)}" for row in top_anomaly_stations.itertuples())
-    lines += ["", "Resultados detallados: `data/processed/anomaly_events.csv` y `data/processed/anomaly_summary.csv`."]
-    (REPORTS_DIR / "anomaly_detection_report.md").write_text("\n".join(lines), encoding="utf-8")
-
-    trend_lines = [
-        "# Informe de tendencias y cambios estructurales",
-        "",
-        "Mann–Kendall se usa para evaluar tendencia monotónica y Theil–Sen para la pendiente robusta. La prueba puede ser sensible a autocorrelación; los p-valores son exploratorios.",
-        "Un algoritmo de segmentación dinámica con penalización busca cambios de nivel en segmentos de meses consecutivos; los huecos separan segmentos y no se imputan.",
-        "",
-        "| Estación | Pendiente Theil–Sen/año | IC 95% | Kendall tau | p-valor | Cambios detectados |",
-        "|---|---:|---:|---:|---:|---:|",
-    ]
-    break_counts = breaks.groupby("station_id").size() if not breaks.empty else pd.Series(dtype=int)
-    for row in trends.itertuples():
-        trend_lines.append(
-            f"| {row.station} | {row.theil_sen_slope_per_year:.3f} | "
-            f"[{row.theil_sen_slope_ci_low:.3f}, {row.theil_sen_slope_ci_high:.3f}] | "
-            f"{row.mann_kendall_tau:.3f} | {row.mann_kendall_p_value:.4g} | "
-            f"{int(break_counts.get(row.station_id, 0))} |"
-        )
-    trend_lines += ["", "La pendiente se expresa en unidades PM10 por año. Un resultado estadístico no atribuye la tendencia a una causa concreta.",
-                    "", "Archivos: `data/processed/trend_metrics.csv`, `data/processed/structural_breaks.csv` y `data/processed/annual_station_statistics.csv`."]
-    (REPORTS_DIR / "trend_analysis_report.md").write_text("\n".join(trend_lines), encoding="utf-8")
-
-    top_pairs = relationships.head(10) if not relationships.empty else relationships
-    relation_lines = [
-        "# Informe de relaciones entre estaciones",
-        "",
-        "Las correlaciones se calculan solo en meses coincidentes (mínimo 24). El desfase positivo indica que la serie B se alinea mejor con valores posteriores respecto a A.",
-        "Estas asociaciones no implican causalidad ni proximidad geográfica. El Excel no incluye coordenadas verificadas ni clasificación territorial.",
-        "",
-        "| Estación A | Estación B | Meses coincidentes | Pearson | Spearman | Desfase seleccionado | Correlación con desfase |",
-        "|---|---|---:|---:|---:|---:|---:|",
-    ]
-    for row in top_pairs.itertuples():
-        relation_lines.append(
-            f"| {row.station_a} | {row.station_b} | {row.overlapping_months} | "
-            f"{row.pearson_correlation:.3f} | {row.spearman_correlation:.3f} | "
-            f"{row.best_lag_months_station_b_after_a} | {row.best_lagged_correlation:.3f} |"
-        )
-    relation_lines += ["", "Tabla completa: `data/processed/station_relationships.csv`."]
-    (REPORTS_DIR / "spatial_analysis_report.md").write_text("\n".join(relation_lines), encoding="utf-8")
 
     trends.to_csv(PROCESSED_DIR / "trend_metrics.csv", index=False)
     breaks.to_csv(PROCESSED_DIR / "structural_breaks.csv", index=False)
-    annual.to_csv(PROCESSED_DIR / "annual_station_statistics.csv", index=False)
     relationships.to_csv(PROCESSED_DIR / "station_relationships.csv", index=False)
 
 
 def main() -> None:
-    for directory in (PROCESSED_DIR, PREDICTIONS_DIR, REPORTS_DIR, CHARTS_DIR):
+    for directory in (PROCESSED_DIR, PREDICTIONS_DIR):
         directory.mkdir(parents=True, exist_ok=True)
 
     frame = read_source()
-    station_columns = [column for column in frame.columns if column != "date"]
-    wide = frame.set_index("date")[station_columns]
-    wide.columns = [normalize_station_name(column) for column in wide.columns]
-    wide = wide.sort_index()
-    wide.to_csv(PROCESSED_DIR / "pm10_wide.csv")
-
     long = clean_long(frame)
     long.to_csv(PROCESSED_DIR / "pm10_clean.csv", index=False, date_format="%Y-%m-%d")
 
-    quality = quality_report(long, wide)
+    quality = quality_report(long)
     quality.to_csv(PROCESSED_DIR / "data_quality_report.csv", index=False, date_format="%Y-%m-%d")
-    make_charts(long, quality)
 
-    metrics, forecasts, backtest_predictions = build_forecasts(long)
-    anomalies, anomaly_summary = detect_anomalies(long)
+    metrics, forecasts = build_forecasts(long)
+    anomalies = detect_anomalies(long)
     anomalies.to_csv(PROCESSED_DIR / "anomaly_events.csv", index=False)
-    anomaly_summary.to_csv(PROCESSED_DIR / "anomaly_summary.csv", index=False)
-    trends, breaks, annual = analyze_trends(long)
+    trends, breaks = analyze_trends(long)
     relationships = analyze_station_relationships(long)
-    write_advanced_reports(
-        metrics, backtest_predictions, forecasts, anomalies, anomaly_summary,
-        trends, breaks, annual, relationships,
+    write_outputs(
+        metrics, forecasts, trends, breaks, relationships,
     )
-    write_summary_report(long, quality, metrics)
 
-    quality.to_csv(REPORTS_DIR / "station_quality.csv", index=False)
     print(f"Long dataset: {len(long):,} rows")
     print(f"Available measurements: {int(long['pm10'].notna().sum()):,}")
     print(f"Quality report: {len(quality)} stations")
     print(f"Forecast metric rows: {len(metrics)}")
-    print(f"Backtest prediction rows: {len(backtest_predictions)}")
     print(f"Forecast rows: {len(forecasts)}")
 
 

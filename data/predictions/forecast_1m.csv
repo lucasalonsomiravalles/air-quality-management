@@ -1,21 +1,21 @@
 station_id,station,origin_date,target_date,horizon_months,predicted_pm10,selected_model,model_version,generated_at_utc
-aviles_guitarra,Avilés Guitarra,2026-11-01,2026-12-01,1,13.014506508310774,linear_regression,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-aviles_llano,Avilés Llano,2026-11-01,2026-12-01,1,18.4875,random_forest,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-aviles_llaranes,Avilés Llaranes,2026-11-01,2026-12-01,1,14.81116262015513,linear_regression,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-cangas,Cangas,2026-11-01,2026-12-01,1,10.107730669759121,linear_regression,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-castrillon,Castrillón,2026-11-01,2026-12-01,1,18.13769512587021,linear_regression,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-gijon_argentina,Gijón Argentina,2026-11-01,2026-12-01,1,32.3375,random_forest,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-gijon_barbara,Gijón Bárbara,2026-11-01,2026-12-01,1,18.615768641596752,linear_regression,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-gijon_castilla,Gijón Castilla,2026-11-01,2026-12-01,1,18.241276214436382,linear_regression,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-gijon_constitucion,Gijón Constitución,2026-11-01,2026-12-01,1,21.3125,random_forest,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-gijon_lauredal,Gijón Lauredal,2026-11-01,2026-12-01,1,60.0,naive_estacional,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-gijon_montevil,Gijón Montevil,2026-11-01,2026-12-01,1,14.1,random_forest,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-langreo_merian,Langreo Merián,2026-11-01,2026-12-01,1,15.317760498669372,linear_regression,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-langreo_sama,Langreo Sama,2026-11-01,2026-12-01,1,17.3,random_forest,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-mieres,Mieres,2026-11-01,2026-12-01,1,12.425,random_forest,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-oviedo_deportes,Oviedo Deportes,2026-11-01,2026-12-01,1,15.752539371078399,linear_regression,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-oviedo_purificacion,Oviedo Purificación,2025-04-01,2025-05-01,1,9.792983513456733,linear_regression,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-oviedo_toros,Oviedo Toros,2026-11-01,2026-12-01,1,9.268478366031616,linear_regression,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-oviedo_trubia,Oviedo Trubia,2026-11-01,2026-12-01,1,21.4625,random_forest,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-san_martin,San Martín,2026-11-01,2026-12-01,1,11.0375,random_forest,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
-siero,Siero,2026-11-01,2026-12-01,1,22.3125,random_forest,astur-air-1.0.0,2026-12-27T20:23:13.618378+00:00
+aviles_guitarra,Avilés Guitarra,2026-11-01,2026-12-01,1,13.014506508310774,linear_regression,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+aviles_llano,Avilés Llano,2026-11-01,2026-12-01,1,18.4875,random_forest,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+aviles_llaranes,Avilés Llaranes,2026-11-01,2026-12-01,1,14.81116262015513,linear_regression,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+cangas,Cangas,2026-11-01,2026-12-01,1,10.107730669759121,linear_regression,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+castrillon,Castrillón,2026-11-01,2026-12-01,1,18.13769512587021,linear_regression,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+gijon_argentina,Gijón Argentina,2026-11-01,2026-12-01,1,32.3375,random_forest,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+gijon_barbara,Gijón Bárbara,2026-11-01,2026-12-01,1,18.615768641596752,linear_regression,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+gijon_castilla,Gijón Castilla,2026-11-01,2026-12-01,1,18.241276214436382,linear_regression,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+gijon_constitucion,Gijón Constitución,2026-11-01,2026-12-01,1,21.3125,random_forest,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+gijon_lauredal,Gijón Lauredal,2026-11-01,2026-12-01,1,60.0,naive_estacional,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+gijon_montevil,Gijón Montevil,2026-11-01,2026-12-01,1,14.1,random_forest,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+langreo_merian,Langreo Merián,2026-11-01,2026-12-01,1,15.317760498669372,linear_regression,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+langreo_sama,Langreo Sama,2026-11-01,2026-12-01,1,17.3,random_forest,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+mieres,Mieres,2026-11-01,2026-12-01,1,12.425,random_forest,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+oviedo_deportes,Oviedo Deportes,2026-11-01,2026-12-01,1,15.752539371078399,linear_regression,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+oviedo_purificacion,Oviedo Purificación,2025-04-01,2025-05-01,1,9.792983513456733,linear_regression,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+oviedo_toros,Oviedo Toros,2026-11-01,2026-12-01,1,9.268478366031616,linear_regression,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+oviedo_trubia,Oviedo Trubia,2026-11-01,2026-12-01,1,21.4625,random_forest,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+san_martin,San Martín,2026-11-01,2026-12-01,1,11.0375,random_forest,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00
+siero,Siero,2026-11-01,2026-12-01,1,22.3125,random_forest,astur-air-1.0.0,2026-12-28T12:34:55.912499+00:00

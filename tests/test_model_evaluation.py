@@ -30,7 +30,7 @@ class ModelEvaluationTests(unittest.TestCase):
             })
         ], ignore_index=True)
 
-        _, forecasts, _ = build_forecasts(long)
+        _, forecasts = build_forecasts(long)
 
         self.assertEqual(set(forecasts["station_id"]), {"station_a", "station_b", "station_c"})
         self.assertEqual(forecasts.groupby("station_id").size().to_dict(), {
