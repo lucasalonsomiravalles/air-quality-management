@@ -204,7 +204,7 @@ function App() {
           <>
           <section className="page-heading" id="overview">
             <div>
-              <div className="eyebrow"><span className="eyebrow-line" /> STATION INTELLIGENCE · ASTURIAS</div>
+              <div className="eyebrow"><span className="eyebrow-line" /> AIR QUALITY STATION'S DETAILS</div>
               <h1>Station <span className="heading-period">details.</span></h1>
               <p className="page-subtitle">Historical PM10, forecasts, anomalies and long-term trends.</p>
             </div>
@@ -239,9 +239,9 @@ function App() {
 
           <section className="kpi-grid station-kpi-grid" aria-label="Station indicators">
             <article className="kpi-card">
-              <div className="kpi-top"><span>COVERAGE · {selectedName.toUpperCase()}</span><span className="kpi-icon"><Gauge size={17} /></span></div>
+              <div className="kpi-top"><span>COVERAGE · {selectedName.toUpperCase()}</span></div>
               <div className="kpi-value">{percent(stations.find((station) => station.station_id === selectedStation)?.coverage_observed_pct)}</div>
-              <div className="kpi-foot">Within the station's observed period</div>
+              <div className="kpi-foot">Percentage of valid values within the station's observed period</div>
             </article>
           </section>
 
@@ -249,15 +249,12 @@ function App() {
             <article className="panel history-panel">
               <div className="panel-heading">
                 <div>
-                  <div className="panel-kicker"><span className="live-dot" /> HISTORICAL SERIES</div>
-                  <h2>PM10 evolution</h2>
-                  <p className="panel-description">{selectedName} · observed monthly values</p>
+                  <div className="panel-kicker">HISTORICAL SERIES</div>
                 </div>
-                <span className="panel-period">1995 — 2026</span>
               </div>
               <div className="history-summary">
                 <span className="history-current">{number(observedHistory.at(-1)?.pm10)} <small>µg/m³</small></span>
-                <span className="history-latest">Latest reading · {observedHistory.at(-1)?.date ? month(observedHistory.at(-1)!.date) : '—'}</span>
+                <span className="history-latest">Latest recorded value · {observedHistory.at(-1)?.date ? month(observedHistory.at(-1)!.date) : '—'}</span>
               </div>
               <div className="chart-wrap">
                 {history.length ? (
@@ -268,16 +265,14 @@ function App() {
                   <div className="chart-empty">{stationLoading ? <LoaderCircle className="spin" /> : 'No data to display'}</div>
                 )}
               </div>
-              <div className="chart-legend"><span className="legend-line" /> Observed PM10 <span className="legend-note">Missing periods are not interpolated</span></div>
+              <div className="chart-legend"><span className="legend-line" /> Observed PM10 <span className="legend-note">Missing periods are caused by no operating months, and are not interpolated</span></div>
             </article>
 
             <article className="panel station-panel">
               <div className="panel-heading compact">
                 <div>
                   <div className="panel-kicker">STATION SUMMARY</div>
-                  <h2>{selectedName}</h2>
                 </div>
-                <span className="station-badge"><Activity size={14} /> Monthly</span>
               </div>
               <div className="station-stats">
                 <div className="station-stat"><span>Historical mean</span><strong>{number(stations.find((station) => station.station_id === selectedStation)?.mean_pm10)} <small>µg/m³</small></strong></div>
@@ -302,9 +297,8 @@ function App() {
           <section className="panel forecast-panel" id="predictions">
             <div className="panel-heading">
               <div>
-                <div className="panel-kicker"><span className="forecast-mark"><Sparkles size={13} /></span> MACHINE LEARNING</div>
-                <h2>Forecasts for {selectedName}</h2>
-                <p className="panel-description">Station-specific model · walk-forward temporal validation</p>
+                <div className="panel-kicker">FORECASTS</div>
+                <p className="panel-description">Station-specific model · Walk-forward temporal validation</p>
               </div>
             </div>
             <div className="forecast-grid">
@@ -328,7 +322,6 @@ function App() {
                 )
               })}
             </div>
-            <div className="forecast-disclaimer"><AlertTriangle size={14} /> Retrospective estimates; not observations or a health alert. Generated from the available CSV files.</div>
           </section>
           )}
 
@@ -336,8 +329,7 @@ function App() {
             <article className="panel anomalies-panel">
               <div className="panel-heading compact">
                 <div>
-                  <div className="panel-kicker"><span className="anomaly-mark" /> STATISTICAL CONTROL</div>
-                  <h2>Detected anomalies</h2>
+                  <div className="panel-kicker">DETECTED ANOMALIES</div>
                   <p className="panel-description">{selectedName} · {anomalies?.flagged_station_months ?? '—'} flagged months</p>
                 </div>
                 <span className="panel-icon amber"><AlertTriangle size={17} /></span>
@@ -352,14 +344,12 @@ function App() {
                 ))}
                 {!anomalies?.events.length && <div className="empty-inline">No anomalies were flagged in this period.</div>}
               </div>
-              <p className="micro-disclaimer">A statistical flag does not by itself confirm a real-world event.</p>
             </article>
 
             <article className="panel trend-panel">
               <div className="panel-heading compact">
                 <div>
-                  <div className="panel-kicker">LONG-TERM TREND</div>
-                  <h2>{currentTrend ? (currentTrend.theil_sen_slope_per_year < 0 ? 'Downward trend' : 'Upward trend') : 'Trend'}</h2>
+                  <div className="panel-kicker">LONG-TERM TREND · {currentTrend ? (currentTrend.theil_sen_slope_per_year < 0 ? 'DOWNWARD TREND' : 'UPWARD TREND') : 'Trend'}</div>
                   <p className="panel-description">Robust Theil–Sen estimate</p>
                 </div>
                 <span className={`trend-icon ${currentTrend && currentTrend.theil_sen_slope_per_year < 0 ? 'down' : ''}`}>
@@ -372,20 +362,18 @@ function App() {
                 <span>Mann–Kendall · τ {number(currentTrend?.mann_kendall_tau, 2)}</span>
                 <span>p {pValue(currentTrend?.mann_kendall_p_value)}</span>
               </div>
-              <p className="micro-disclaimer">Temporal association; not causal attribution. Autocorrelation may affect the p-value.</p>
             </article>
 
             <article className="panel station-relations">
               <div className="panel-heading compact">
                 <div>
-                  <div className="panel-kicker">SHARED PATTERNS</div>
-                  <h2>Related stations</h2>
-                  <p className="panel-description">Correlation in coincident months</p>
+                  <div className="panel-kicker">CORRELATIONS</div>
+                  <p className="panel-description">Top most related stations</p>
                 </div>
                 <span className="panel-icon green"><Activity size={17} /></span>
               </div>
               <div className="relation-list">
-                {relationships.slice(0, 4).map((relation) => {
+                {relationships.slice(0, 7).map((relation) => {
                   const other = relation.station_a_id === selectedStation ? relation.station_b : relation.station_a
                   return (
                     <div className="relation-row" key={`${relation.station_a_id}-${relation.station_b_id}`}>
@@ -397,7 +385,6 @@ function App() {
                 })}
                 {!relationships.length && <div className="empty-inline">No pairs have enough coincident months.</div>}
               </div>
-              <p className="micro-disclaimer">Correlation does not imply causation or geographic proximity.</p>
             </article>
           </section>
           </>
