@@ -65,7 +65,7 @@ def load_forecasts() -> pd.DataFrame:
             PREDICTIONS_DIR / f"forecast_{horizon}m.csv",
             parse_dates=["origin_date", "target_date"],
         )
-        for horizon in (1, 3, 6)
+        for horizon in (3, 6, 12)
     ]
     return pd.concat(frames, ignore_index=True)
 
@@ -243,8 +243,8 @@ def model_metrics(station: str | None = None, horizon_months: int | None = None)
         station_id, _ = resolve_station(station)
         metrics = metrics.loc[metrics["station_id"] == station_id]
     if horizon_months is not None:
-        if horizon_months not in (1, 3, 6):
-            raise AnalyticsInputError("horizon_months must be 1, 3, or 6.")
+        if horizon_months not in (3, 6, 12):
+            raise AnalyticsInputError("horizon_months must be 3, 6, or 12.")
         metrics = metrics.loc[metrics["horizon_months"] == horizon_months]
     return clean_data(
         metrics.sort_values(["station", "horizon_months", "mae"]).to_dict(orient="records")

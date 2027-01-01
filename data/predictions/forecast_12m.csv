@@ -1,0 +1,20 @@
+station_id,station,origin_date,target_date,horizon_months,predicted_pm10,selected_model,model_version,generated_at_utc
+aviles_guitarra,Avilés-Plaza de la Guitarra,2026-11-01,2027-11-01,12,13.0,naive_estacional,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+aviles_llano,Avilés-Llano Ponte,2026-11-01,2027-11-01,12,16.0,naive_estacional,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+aviles_llaranes,Avilés-Llaranes,2026-11-01,2027-11-01,12,13.0,naive_estacional,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+cangas,Cangas del Narcea,2026-11-01,2027-11-01,12,10.0,naive_estacional,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+castrillon,Castrillón-Salinas,2026-11-01,2027-11-01,12,17.802547619047626,random_forest,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+gijon_argentina,Gijón-Avenida de Argentina,2026-11-01,2027-11-01,12,27.0,naive_estacional,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+gijon_barbara,Gijón-Santa Bárbara,2026-11-01,2027-11-01,12,19.354285714285712,random_forest,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+gijon_castilla,Gijón-Avenida de Castilla,2026-11-01,2027-11-01,12,22.26576447906274,hist_gradient_boosting,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+gijon_constitucion,Gijón-Avenida de la Constitución,2026-11-01,2027-11-01,12,19.0,naive_estacional,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+gijon_montevil,Gijón-Montevil,2026-11-01,2027-11-01,12,15.494510602015508,hist_gradient_boosting,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+langreo_merian,Langreo-Meriñán,2026-11-01,2027-11-01,12,14.0,naive_estacional,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+langreo_sama,Langreo-Sama,2026-11-01,2027-11-01,12,14.0,naive_estacional,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+mieres,Mieres-Jardines Juan XXIII,2026-11-01,2027-11-01,12,12.215306150340409,hist_gradient_boosting,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+oviedo_deportes,Oviedo-Palacio de los Deportes,2026-11-01,2027-11-01,12,14.0,naive_estacional,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+oviedo_purificacion,Oviedo-Purificación Tomás,2025-04-01,2026-04-01,12,3.0,naive_estacional,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+oviedo_toros,Oviedo-Plaza de Toros,2026-11-01,2027-11-01,12,9.0,naive_estacional,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+oviedo_trubia,Oviedo-Trubia,2026-11-01,2027-11-01,12,23.0,naive_estacional,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+san_martin,San Martín del Rey Aurelio-Blimea,2026-11-01,2027-11-01,12,10.746543214511677,hist_gradient_boosting,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00
+siero,Siero-Lugones Instituto,2026-11-01,2027-11-01,12,20.65188744588745,random_forest,astur-air-1.0.0,2027-01-01T12:06:58.045367+00:00

@@ -307,7 +307,7 @@ function App() {
               </div>
             </div>
             <div className="forecast-grid">
-              {[1, 3, 6].map((horizon) => {
+              {[3, 6, 12].map((horizon) => {
                 const forecast = forecasts.find((item) => item.horizon_months === horizon)
                 const metric = metrics.find(
                   (item) => item.model === forecast?.selected_model && item.horizon_months === horizon,
@@ -315,7 +315,7 @@ function App() {
                 return (
                   <article className="forecast-card" key={horizon}>
                     <div className="forecast-card-head">
-                      <span className="forecast-horizon">+{horizon} <small>{horizon === 1 ? 'MONTH' : 'MONTHS'}</small></span>
+                      <span className="forecast-horizon">+{horizon} <small>MONTHS</small></span>
                       {forecast && <span className="model-tag">{modelLabel(forecast.selected_model)}</span>}
                     </div>
                     <div className="forecast-value">{number(forecast?.predicted_pm10)} <small>µg/m³</small></div>

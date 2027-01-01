@@ -9,7 +9,7 @@ Air Quality Management is a PM10 air-quality dashboard for Asturias. It combines
   - Station detail page with history, forecasts, anomalies, trends, and related stations
 - Public OpenStreetMap tiles with no map API key
 - Responsive dark-blue interface
-- Walk-forward PM10 forecasts for 1, 3, and 6 months
+- Walk-forward PM10 forecasts for 3, 6, and 12 months
 - Reproducible Python data pipeline and tests
 
 ## Requirements
