@@ -11,6 +11,18 @@ from src.data_processing.pipeline import (
 
 
 class ModelEvaluationTests(unittest.TestCase):
+    def test_only_supported_forecast_model_families_are_used(self):
+        from src.data_processing.pipeline import build_model
+
+        self.assertEqual(
+            build_model("random_forest").__class__.__name__,
+            "RandomForestRegressor",
+        )
+        self.assertEqual(
+            build_model("hist_gradient_boosting").__class__.__name__,
+            "HistGradientBoostingRegressor",
+        )
+
     def test_forecasts_are_not_generated_for_stations_with_too_few_complete_rows(self):
         dates = pd.date_range("2000-01-01", periods=96, freq="MS")
         long = pd.concat([

@@ -1,303 +1,303 @@
 date,station_id,pm10,station,year,month,season,iqr_global,zscore_global,zscore_global_flag,iqr_seasonal,zscore_seasonal,zscore_seasonal_flag,isolation_forest_flag,any_anomaly_flag
-1997-03-01,aviles_guitarra,104.0,Avilés Guitarra,1997,3,Spring,True,3.0584793526621437,True,True,2.4750317984435597,False,True,True
-1997-09-01,aviles_guitarra,83.0,Avilés Guitarra,1997,9,Autumn,False,2.0661727182428704,False,False,2.265930335927586,False,True,True
-1998-07-01,aviles_guitarra,79.0,Avilés Guitarra,1998,7,Summer,False,1.8771619307344374,False,False,2.456239315590882,False,True,True
-1998-10-01,aviles_guitarra,96.0,Avilés Guitarra,1998,10,Autumn,False,2.6804577776452776,False,True,2.46281131777537,False,True,True
-1998-11-01,aviles_guitarra,99.0,Avilés Guitarra,1998,11,Autumn,True,2.822215868276602,False,True,2.940927305599582,False,True,True
-1998-12-01,aviles_guitarra,127.0,Avilés Guitarra,1998,12,Winter,True,4.1452913808356335,True,True,3.1958796246060897,True,True,True
-1999-01-01,aviles_guitarra,104.0,Avilés Guitarra,1999,1,Winter,True,3.0584793526621437,True,True,2.6203213830947143,False,True,True
-1999-03-01,aviles_guitarra,100.0,Avilés Guitarra,1999,3,Spring,True,2.8694685651537104,False,True,2.3120220202804274,False,True,True
-1999-04-01,aviles_guitarra,88.0,Avilés Guitarra,1999,4,Spring,False,2.3024362026284115,False,True,2.3809254820799737,False,True,True
-2000-06-01,aviles_guitarra,80.0,Avilés Guitarra,2000,6,Summer,False,1.9244146276115455,False,False,2.1723644890714144,False,True,True
-2001-12-01,aviles_guitarra,102.0,Avilés Guitarra,2001,12,Winter,True,2.963973958907927,False,False,2.2435912978462293,False,True,True
-2002-01-01,aviles_guitarra,99.0,Avilés Guitarra,2002,1,Winter,True,2.822215868276602,False,True,2.4146446654263696,False,False,True
-1995-08-01,aviles_llano,86.0,Avilés Llano,1995,8,Summer,False,1.898175509997615,False,True,2.44806889866537,False,False,True
-1995-10-01,aviles_llano,92.0,Avilés Llano,1995,10,Autumn,False,2.1516410825492254,False,True,2.6755917494834573,False,True,True
-1995-11-01,aviles_llano,88.0,Avilés Llano,1995,11,Autumn,False,1.982664034181485,False,True,2.1637998216784333,False,False,True
-1996-04-01,aviles_llano,88.0,Avilés Llano,1996,4,Spring,False,1.982664034181485,False,True,1.8069386648189303,False,False,True
-1996-07-01,aviles_llano,89.0,Avilés Llano,1996,7,Summer,False,2.02490829627342,False,False,2.723306355317607,False,True,True
-1996-08-01,aviles_llano,80.0,Avilés Llano,1996,8,Summer,False,1.6447099374460046,False,True,2.1492888362298324,False,False,True
-1996-09-01,aviles_llano,92.0,Avilés Llano,1996,9,Autumn,False,2.1516410825492254,False,True,2.3392508208811953,False,True,True
-1996-12-01,aviles_llano,93.0,Avilés Llano,1996,12,Winter,True,2.1938853446411604,False,False,1.6463794351461412,False,False,True
-1997-01-01,aviles_llano,96.0,Avilés Llano,1997,1,Winter,True,2.3206181309169653,False,False,2.134670686937644,False,False,True
-1997-02-01,aviles_llano,102.0,Avilés Llano,1997,2,Winter,True,2.5740837034685757,False,False,2.2327687965011163,False,False,True
-1997-03-01,aviles_llano,123.0,Avilés Llano,1997,3,Spring,True,3.4612132073992123,True,True,2.8866491542428356,False,True,True
-1997-04-01,aviles_llano,101.0,Avilés Llano,1997,4,Spring,True,2.5318394413766407,False,True,2.325868031004043,False,True,True
-1997-08-01,aviles_llano,87.0,Avilés Llano,1997,8,Summer,False,1.94041977208955,False,True,2.497865575737959,False,False,True
-1997-09-01,aviles_llano,106.0,Avilés Llano,1997,9,Autumn,True,2.743060751836316,False,True,2.9646393280550347,False,True,True
-1997-10-01,aviles_llano,96.0,Avilés Llano,1997,10,Autumn,True,2.3206181309169653,False,True,2.8709149986590905,False,True,True
-1998-02-01,aviles_llano,102.0,Avilés Llano,1998,2,Winter,True,2.5740837034685757,False,False,2.2327687965011163,False,False,True
-1998-05-01,aviles_llano,90.0,Avilés Llano,1998,5,Spring,False,2.067152558365355,False,True,2.2604878729652094,False,False,True
-1998-11-01,aviles_llano,102.0,Avilés Llano,1998,11,Autumn,True,2.5740837034685757,False,True,2.7804046296944804,False,True,True
-1998-12-01,aviles_llano,151.0,Avilés Llano,1998,12,Winter,True,4.644052545973394,True,True,3.5951550930742266,True,True,True
-1999-01-01,aviles_llano,116.0,Avilés Llano,1999,1,Winter,True,3.165503372755667,True,True,2.9309978986713014,False,True,True
-1999-03-01,aviles_llano,93.0,Avilés Llano,1999,3,Spring,True,2.1938853446411604,False,False,1.7744326953450205,False,False,True
-1999-06-01,aviles_llano,121.0,Avilés Llano,1999,6,Summer,True,3.376724683215342,True,True,3.0662569005815583,True,True,True
-2002-04-01,aviles_llano,98.0,Avilés Llano,2002,4,Spring,True,2.4051066551008358,False,True,2.20611510034594,False,False,True
-1995-11-01,aviles_llaranes,69.0,Avilés Llaranes,1995,11,Autumn,False,1.833711849025748,False,True,2.290284291567502,False,False,True
-1998-07-01,aviles_llaranes,89.0,Avilés Llaranes,1998,7,Summer,True,2.9413739506300476,False,True,3.114505456853997,True,True,True
-1998-08-01,aviles_llaranes,118.0,Avilés Llaranes,1998,8,Summer,True,4.547483997956282,True,True,3.8313556568837006,True,True,True
-1998-09-01,aviles_llaranes,80.0,Avilés Llaranes,1998,9,Autumn,False,2.442926004908113,False,False,2.7165259820144207,False,True,True
-1998-10-01,aviles_llaranes,96.0,Avilés Llaranes,1998,10,Autumn,True,3.3290556861915523,True,True,3.376000579482143,True,True,True
-1998-11-01,aviles_llaranes,74.0,Avilés Llaranes,1998,11,Autumn,False,2.110627374426823,False,True,2.6202044265051994,False,True,True
-1998-12-01,aviles_llaranes,85.0,Avilés Llaranes,1998,12,Winter,True,2.719841530309188,False,True,2.889257708219839,False,True,True
-1999-02-01,aviles_llaranes,94.0,Avilés Llaranes,1999,2,Winter,True,3.2182894760311225,True,True,3.0547587551938724,True,True,True
-1999-03-01,aviles_llaranes,144.0,Avilés Llaranes,1999,3,Spring,True,5.987444730041871,True,True,4.114920748055305,True,True,True
-1999-04-01,aviles_llaranes,125.0,Avilés Llaranes,1999,4,Spring,True,4.935165733517787,True,True,4.146656837357846,True,True,True
-2006-07-01,aviles_llaranes,72.0,Avilés Llaranes,2006,7,Summer,False,1.9998611642663928,False,False,2.170154812980312,False,True,True
-2020-06-01,aviles_llaranes,11.0,Avilés Llaranes,2020,6,Summer,False,-1.378508245626721,False,False,-1.5990717687752336,False,True,True
-1998-01-01,cangas,64.0,Cangas,1998,1,Winter,True,3.273403303458449,True,True,3.517227091453894,True,True,True
-1998-02-01,cangas,75.0,Cangas,1998,2,Winter,True,4.157248031250979,True,True,3.0502833272778855,True,True,True
-1998-03-01,cangas,72.0,Cangas,1998,3,Spring,True,3.916199469125744,True,True,3.5005468820692878,True,True,True
-1998-05-01,cangas,54.0,Cangas,1998,5,Spring,True,2.469908096374331,False,True,2.5393116582009743,False,False,True
-1998-06-01,cangas,49.0,Cangas,1998,6,Summer,True,2.068160492832272,False,False,1.6803393036733822,False,False,True
-2000-07-01,cangas,75.0,Cangas,2000,7,Summer,True,4.157248031250979,True,True,3.62933914441457,True,True,True
-2000-08-01,cangas,71.0,Cangas,2000,8,Summer,True,3.835849948417332,True,True,3.513737432169324,True,True,True
-2000-09-01,cangas,93.0,Cangas,2000,9,Autumn,True,5.603539404002391,True,True,4.144702420779932,True,True,True
-2000-10-01,cangas,39.0,Cangas,2000,10,Autumn,False,1.2646652857481537,False,True,2.6805357084924353,False,False,True
-2000-11-01,cangas,42.0,Cangas,2000,11,Autumn,False,1.5057138478733891,False,True,2.9054692302507403,False,False,True
-2001-01-01,cangas,47.0,Cangas,2001,1,Winter,False,1.9074614514154482,False,True,2.025274716768077,False,False,True
-2001-02-01,cangas,67.0,Cangas,2001,2,Winter,True,3.5144518655836845,True,True,2.5463445408809036,False,True,True
-2001-04-01,cangas,63.0,Cangas,2001,4,Spring,True,3.193053782750037,True,True,3.4744737009436477,True,True,True
-2001-05-01,cangas,62.0,Cangas,2001,5,Spring,True,3.1127042620416256,True,True,3.1834297373543925,True,True,True
-2001-06-01,cangas,74.0,Cangas,2001,6,Summer,True,4.076898510542567,True,True,3.4167789656570045,True,True,True
-2003-03-01,cangas,52.0,Cangas,2003,3,Spring,True,2.3092090549575075,False,True,2.0072865222038,False,False,True
-2003-08-01,cangas,50.0,Cangas,2003,8,Summer,True,2.1485100135406836,False,True,1.9702936365422516,False,False,True
-2004-02-01,cangas,51.0,Cangas,2004,2,Winter,True,2.2288595342490956,False,True,1.5384669680869398,False,False,True
-2015-06-01,castrillon,27.0,Castrillón,2015,6,Summer,False,1.5727716937198586,False,False,1.572698791067899,False,True,True
-2017-01-01,castrillon,25.0,Castrillón,2017,1,Winter,False,1.1094240163169125,False,True,1.754256587153093,False,False,True
-2020-01-01,castrillon,11.0,Castrillón,2020,1,Winter,False,-2.134009725503709,False,True,-1.9763143829952574,False,True,True
-2020-02-01,castrillon,36.0,Castrillón,2020,2,Winter,True,3.657836242033115,True,False,2.231518495721684,False,True,True
-2020-11-01,castrillon,30.0,Castrillón,2020,11,Autumn,False,2.2677932098242772,False,False,1.8836187517381446,False,True,True
-2025-03-01,castrillon,9.0,Castrillón,2025,3,Spring,False,-2.597357402906655,False,False,-1.8286287755246446,False,True,True
-1995-02-01,gijon_argentina,97.0,Gijón Argentina,1995,2,Winter,True,2.7184452041039937,False,True,2.4948734306328717,False,True,True
-1995-05-01,gijon_argentina,105.0,Gijón Argentina,1995,5,Spring,True,3.1227936442877757,True,True,3.35392812379627,True,True,True
-1995-06-01,gijon_argentina,110.0,Gijón Argentina,1995,6,Summer,True,3.3755114194026397,True,True,3.3978685820583103,True,True,True
-1995-07-01,gijon_argentina,82.0,Gijón Argentina,1995,7,Summer,False,1.960291878759402,False,True,2.8805928301707273,False,True,True
-1995-10-01,gijon_argentina,117.0,Gijón Argentina,1995,10,Autumn,True,3.729316304563449,True,True,3.619403424905485,True,True,True
-1995-11-01,gijon_argentina,139.0,Gijón Argentina,1995,11,Autumn,True,4.84127451506885,True,True,4.286806821471491,True,True,True
-1995-12-01,gijon_argentina,118.0,Gijón Argentina,1995,12,Winter,True,3.7798598595864217,True,True,3.232398248911056,True,True,True
-1996-01-01,gijon_argentina,95.0,Gijón Argentina,1996,1,Winter,True,2.617358094058048,False,True,2.1934592879608377,False,False,True
-1996-03-01,gijon_argentina,88.0,Gijón Argentina,1996,3,Spring,False,2.2635532088972385,False,False,1.8286087333645367,False,True,True
-1996-10-01,gijon_argentina,79.0,Gijón Argentina,1996,10,Autumn,False,1.8086612136904836,False,True,1.7050082249554765,False,False,True
-1996-12-01,gijon_argentina,84.0,Gijón Argentina,1996,12,Winter,False,2.0613789888053473,False,True,1.6419273304888289,False,False,True
-1997-01-01,gijon_argentina,98.0,Gijón Argentina,1997,1,Winter,True,2.7689887591269664,False,True,2.3352586762734573,False,False,True
-1997-02-01,gijon_argentina,96.0,Gijón Argentina,1997,2,Winter,True,2.6679016490810206,False,True,2.4427216596621237,False,True,True
-1997-03-01,gijon_argentina,110.0,Gijón Argentina,1997,3,Spring,True,3.3755114194026397,True,False,2.864280936332062,False,True,True
-1998-02-01,gijon_argentina,86.0,Gijón Argentina,1998,2,Winter,False,2.162466098851293,False,True,1.9212039499546456,False,False,True
-1998-12-01,gijon_argentina,86.0,Gijón Argentina,1998,12,Winter,False,2.162466098851293,False,True,1.7354844433371952,False,False,True
-2001-06-01,gijon_argentina,80.0,Gijón Argentina,2001,6,Summer,False,1.8592047687134563,False,False,1.9718677782161496,False,True,True
-2001-07-01,gijon_argentina,71.0,Gijón Argentina,2001,7,Summer,False,1.4043127735067014,False,True,2.1991622681948564,False,False,True
-2001-10-01,gijon_argentina,85.0,Gijón Argentina,2001,10,Autumn,False,2.1119225438283205,False,True,2.007281151263373,False,True,True
-2015-12-01,gijon_barbara,42.0,Gijón Bárbara,2015,12,Winter,True,4.538226565638783,True,True,2.5174401993840685,False,True,True
-2017-10-01,gijon_barbara,30.0,Gijón Bárbara,2017,10,Autumn,False,2.0315181463892515,False,True,2.497421350525749,False,True,True
-2019-06-01,gijon_barbara,13.0,Gijón Bárbara,2019,6,Summer,False,-1.5196521142142512,False,False,-1.730330313565302,False,True,True
-2019-10-01,gijon_barbara,12.0,Gijón Bárbara,2019,10,Autumn,False,-1.7285444824850453,False,True,-1.5892681321527493,False,False,True
-2019-11-01,gijon_barbara,12.0,Gijón Bárbara,2019,11,Autumn,False,-1.7285444824850453,False,False,-1.5621441303853303,False,True,True
-2025-10-01,gijon_barbara,22.0,Gijón Bárbara,2025,10,Autumn,False,0.3603792002228974,False,True,0.6811149137797496,False,False,True
-1999-01-01,gijon_castilla,67.0,Gijón Castilla,1999,1,Winter,True,2.434686840046397,False,False,1.9683012627480394,False,False,True
-1999-08-01,gijon_castilla,54.0,Gijón Castilla,1999,8,Summer,False,1.5409356660638778,False,True,1.678380869534037,False,False,True
-1999-09-01,gijon_castilla,65.0,Gijón Castilla,1999,9,Autumn,False,2.297186659433702,False,False,2.150971044690606,False,True,True
-1999-12-01,gijon_castilla,63.0,Gijón Castilla,1999,12,Winter,False,2.159686478821006,False,True,2.202686739358489,False,False,True
-2000-01-01,gijon_castilla,69.0,Gijón Castilla,2000,1,Winter,True,2.572187020659092,False,False,2.0896942921686232,False,False,True
-2000-02-01,gijon_castilla,68.0,Gijón Castilla,2000,2,Winter,True,2.503436930352745,False,False,2.407413725017376,False,True,True
-2000-03-01,gijon_castilla,68.0,Gijón Castilla,2000,3,Spring,True,2.503436930352745,False,False,2.2032851838907077,False,True,True
-2000-05-01,gijon_castilla,76.0,Gijón Castilla,2000,5,Spring,True,3.0534376528035256,True,True,2.973014611906156,False,True,True
-2000-06-01,gijon_castilla,76.0,Gijón Castilla,2000,6,Summer,True,3.0534376528035256,True,True,3.010796487423303,True,True,True
-2000-07-01,gijon_castilla,71.0,Gijón Castilla,2000,7,Summer,True,2.7096872012717874,False,True,2.873630304856457,False,True,True
-2000-08-01,gijon_castilla,73.0,Gijón Castilla,2000,8,Summer,True,2.8471873818844826,False,True,2.920242653389542,False,True,True
-2000-09-01,gijon_castilla,83.0,Gijón Castilla,2000,9,Autumn,True,3.534688284947959,True,True,3.249339237724107,True,True,True
-2000-12-01,gijon_castilla,68.0,Gijón Castilla,2000,12,Winter,True,2.503436930352745,False,True,2.5716231038912385,False,True,True
-2001-05-01,gijon_castilla,59.0,Gijón Castilla,2001,5,Spring,False,1.8846861175956158,False,True,1.8635725738045905,False,False,True
-2001-08-01,gijon_castilla,59.0,Gijón Castilla,2001,8,Summer,False,1.8846861175956158,False,True,2.005186602127591,False,False,True
-2001-12-01,gijon_castilla,57.0,Gijón Castilla,2001,12,Winter,False,1.7471859369829206,False,True,1.75996310191919,False,False,True
-2002-01-01,gijon_castilla,70.0,Gijón Castilla,2002,1,Winter,True,2.64093711096544,False,False,2.1503908068789155,False,False,True
-2003-03-01,gijon_castilla,69.0,Gijón Castilla,2003,3,Spring,True,2.572187020659092,False,False,2.2709984401332117,False,True,True
-2003-08-01,gijon_castilla,56.0,Gijón Castilla,2003,8,Summer,False,1.678435846676573,False,True,1.8091031625714586,False,False,True
-1995-01-01,gijon_constitucion,81.0,Gijón Constitución,1995,1,Winter,True,2.723098416826723,False,False,2.014628386924493,False,False,True
-1995-02-01,gijon_constitucion,89.0,Gijón Constitución,1995,2,Winter,True,3.2056006825218666,True,False,2.418834407619968,False,True,True
-1995-07-01,gijon_constitucion,62.0,Gijón Constitución,1995,7,Summer,False,1.5771555358007583,False,True,2.6824335527586567,False,False,True
-1995-10-01,gijon_constitucion,79.0,Gijón Constitución,1995,10,Autumn,False,2.6024728504029375,False,True,2.9801697691371136,False,True,True
-1995-11-01,gijon_constitucion,97.0,Gijón Constitución,1995,11,Autumn,True,3.6881029482170096,True,True,3.760138565615223,True,True,True
-1995-12-01,gijon_constitucion,94.0,Gijón Constitución,1995,12,Winter,True,3.5071645985813307,True,True,2.9422018650048187,False,True,True
-1996-01-01,gijon_constitucion,85.0,Gijón Constitución,1996,1,Winter,True,2.964349549674295,False,False,2.208583293740205,False,True,True
-1996-06-01,gijon_constitucion,66.0,Gijón Constitución,1996,6,Summer,False,1.8184066686483298,False,False,2.437283448458495,False,True,True
-1996-10-01,gijon_constitucion,71.0,Gijón Constitución,1996,10,Autumn,False,2.1199705847077945,False,True,2.437163747144871,False,True,True
-1996-12-01,gijon_constitucion,87.0,Gijón Constitución,1996,12,Winter,True,3.0849751160980805,True,True,2.5644161817468034,False,True,True
-1997-01-01,gijon_constitucion,94.0,Gijón Constitución,1997,1,Winter,True,3.5071645985813307,True,True,2.6449818340755575,False,True,True
-1997-02-01,gijon_constitucion,95.0,Gijón Constitución,1997,2,Winter,True,3.567477381793224,True,True,2.72158291235467,False,True,True
-1997-03-01,gijon_constitucion,108.0,Gijón Constitución,1997,3,Spring,True,4.351543563547831,True,True,3.2940532885531377,True,True,True
-1997-04-01,gijon_constitucion,81.0,Gijón Constitución,1997,4,Spring,True,2.723098416826723,False,True,2.868274009690797,False,True,True
-2022-03-01,gijon_lauredal,44.0,Gijón Lauredal,2022,3,Spring,False,1.7717954111583263,False,False,1.4770829352375126,False,True,True
-2023-05-01,gijon_lauredal,33.0,Gijón Lauredal,2023,5,Spring,False,0.5587404616100946,False,True,1.410849658985386,False,False,True
-2023-08-01,gijon_lauredal,15.0,Gijón Lauredal,2023,8,Summer,False,-1.4262585467415574,False,True,-1.3585174346518942,False,False,True
-2024-05-01,gijon_lauredal,14.0,Gijón Lauredal,2024,5,Spring,False,-1.5365362694277602,False,True,-1.3814569577565234,False,False,True
-2024-06-01,gijon_lauredal,14.0,Gijón Lauredal,2024,6,Summer,False,-1.5365362694277602,False,True,-1.5387105178699034,False,False,True
-2025-08-01,gijon_lauredal,26.0,Gijón Lauredal,2025,8,Summer,False,-0.2132035971933256,False,True,1.4088328951945577,False,False,True
-2025-12-01,gijon_lauredal,60.0,Gijón Lauredal,2025,12,Winter,True,3.536238974137572,True,True,1.742834410750405,False,True,True
-2010-08-01,gijon_montevil,35.0,Gijón Montevil,2010,8,Summer,False,2.435842033015219,False,True,2.6274563367895714,False,True,True
-2011-04-01,gijon_montevil,36.0,Gijón Montevil,2011,4,Spring,True,2.6339258054262795,False,True,2.259323557560721,False,True,True
-2012-03-01,gijon_montevil,37.0,Gijón Montevil,2012,3,Spring,True,2.8320095778373404,False,False,1.690449359626172,False,True,True
-2013-07-01,gijon_montevil,31.0,Gijón Montevil,2013,7,Summer,False,1.643506943370977,False,True,2.2570801310595647,False,True,True
-2018-05-01,gijon_montevil,28.0,Gijón Montevil,2018,5,Spring,False,1.0492556261377954,False,True,1.341100129300204,False,False,True
-2020-02-01,gijon_montevil,38.0,Gijón Montevil,2020,2,Winter,True,3.030093350248401,True,True,2.3982661804455545,False,True,True
-2023-05-01,gijon_montevil,28.0,Gijón Montevil,2023,5,Spring,False,1.0492556261377954,False,True,1.341100129300204,False,False,True
-2024-05-01,gijon_montevil,13.0,Gijón Montevil,2024,5,Spring,False,-1.9220009600281123,False,True,-2.3361099026519696,False,False,True
-2024-06-01,gijon_montevil,15.0,Gijón Montevil,2024,6,Summer,False,-1.5258334152059914,False,False,-2.399112407018859,False,True,True
-2024-07-01,gijon_montevil,15.0,Gijón Montevil,2024,7,Summer,False,-1.5258334152059914,False,True,-1.6783416359160868,False,False,True
-2025-01-01,gijon_montevil,13.0,Gijón Montevil,2025,1,Winter,False,-1.9220009600281123,False,True,-1.977733017492716,False,False,True
-2025-05-01,gijon_montevil,14.0,Gijón Montevil,2025,5,Spring,False,-1.7239171876170518,False,True,-2.090962567188491,False,False,True
-2025-07-01,gijon_montevil,14.0,Gijón Montevil,2025,7,Summer,False,-1.7239171876170518,False,True,-1.9243054963520652,False,False,True
-2025-11-01,gijon_montevil,9.0,Gijón Montevil,2025,11,Autumn,True,-2.7143360496723545,False,True,-2.311655360675646,False,True,True
-2026-01-01,gijon_montevil,11.0,Gijón Montevil,2026,1,Winter,False,-2.318168504850233,False,True,-2.426019168124398,False,False,True
-2001-12-01,langreo_merian,59.0,Langreo Merián,2001,12,Winter,False,2.518337296679167,False,False,2.0986367471360214,False,True,True
-2002-01-01,langreo_merian,57.0,Langreo Merián,2002,1,Winter,False,2.355131293182132,False,True,1.688797314830993,False,False,True
-2003-08-01,langreo_merian,59.0,Langreo Merián,2003,8,Summer,False,2.518337296679167,False,True,2.7438266697636005,False,True,True
-2004-06-01,langreo_merian,53.0,Langreo Merián,2004,6,Summer,False,2.028719286188062,False,False,2.0054626830273077,False,True,True
-2004-08-01,langreo_merian,49.0,Langreo Merián,2004,8,Summer,False,1.7023072791939922,False,True,1.9294488910666412,False,False,True
-2004-09-01,langreo_merian,47.0,Langreo Merián,2004,9,Autumn,False,1.5391012756969573,False,True,1.909744325872429,False,False,True
-2004-11-01,langreo_merian,54.0,Langreo Merián,2004,11,Autumn,False,2.1103222879365795,False,False,2.241770241182844,False,True,True
-2005-01-01,langreo_merian,60.0,Langreo Merián,2005,1,Winter,False,2.5999402984276845,False,True,1.887947941579931,False,False,True
-2005-03-01,langreo_merian,61.0,Langreo Merián,2005,3,Spring,False,2.6815433001762017,False,False,2.4726767752342007,False,True,True
-2005-12-01,langreo_merian,59.0,Langreo Merián,2005,12,Winter,False,2.518337296679167,False,False,2.0986367471360214,False,True,True
-2006-01-01,langreo_merian,59.0,Langreo Merián,2006,1,Winter,False,2.518337296679167,False,True,1.8215643993302848,False,False,True
-2006-02-01,langreo_merian,63.0,Langreo Merián,2006,2,Winter,True,2.8447493036732365,False,False,2.1707386392105965,False,True,True
-2006-09-01,langreo_merian,49.0,Langreo Merián,2006,9,Autumn,False,1.7023072791939922,False,True,2.0903019712276403,False,True,True
-2007-01-01,langreo_merian,63.0,Langreo Merián,2007,1,Winter,True,2.8447493036732365,False,True,2.0870985683288685,False,True,True
-2008-02-01,langreo_merian,66.0,Langreo Merián,2008,2,Winter,True,3.089558308918789,True,False,2.385064732702276,False,True,True
-1995-03-01,langreo_sama,80.0,Langreo Sama,1995,3,Spring,False,1.8836461921157281,False,False,1.9045839281391606,False,True,True
-1995-04-01,langreo_sama,98.0,Langreo Sama,1995,4,Spring,False,2.6832556437019743,False,True,3.198319710873706,True,True,True
-1995-05-01,langreo_sama,74.0,Langreo Sama,1995,5,Spring,False,1.617109708253646,False,False,2.4128148964308878,False,True,True
-1995-08-01,langreo_sama,69.0,Langreo Sama,1995,8,Summer,False,1.394995971701911,False,True,2.275410436910111,False,False,True
-1995-09-01,langreo_sama,70.0,Langreo Sama,1995,9,Autumn,False,1.439418719012258,False,False,2.1500247516311366,False,True,True
-1995-11-01,langreo_sama,96.0,Langreo Sama,1995,11,Autumn,False,2.5944101490812805,False,False,2.1386616706415125,False,True,True
-1995-12-01,langreo_sama,102.0,Langreo Sama,1995,12,Winter,True,2.860946632943362,False,False,1.588103260403634,False,False,True
-1997-01-01,langreo_sama,98.0,Langreo Sama,1997,1,Winter,False,2.6832556437019743,False,False,1.8969783005925294,False,True,True
-1997-12-01,langreo_sama,102.0,Langreo Sama,1997,12,Winter,True,2.860946632943362,False,False,1.588103260403634,False,False,True
-1998-02-01,langreo_sama,108.0,Langreo Sama,1998,2,Winter,True,3.127483116805444,True,False,2.351114919730247,False,True,True
-1998-12-01,langreo_sama,107.0,Langreo Sama,1998,12,Winter,True,3.0830603694950973,True,False,1.7463859773873849,False,True,True
-2001-12-01,langreo_sama,122.0,Langreo Sama,2001,12,Winter,True,3.749401579150302,True,False,2.2212341283386374,False,True,True
-2002-01-01,langreo_sama,99.0,Langreo Sama,2002,1,Winter,False,2.7276783910123212,False,False,1.933825166444628,False,True,True
-2003-03-01,langreo_sama,85.0,Langreo Sama,2003,3,Spring,False,2.1057599286674633,False,False,2.1415105002592005,False,True,True
-2003-08-01,langreo_sama,71.0,Langreo Sama,2003,8,Summer,False,1.483841466322605,False,True,2.391521915995236,False,False,True
-2003-03-01,mieres,58.0,Mieres,2003,3,Spring,True,3.7089378922458933,True,True,2.6407739602462645,False,True,True
-2003-04-01,mieres,41.0,Mieres,2003,4,Spring,False,1.7525886459244664,False,True,2.4070817240240854,False,True,True
-2003-08-01,mieres,42.0,Mieres,2003,8,Summer,False,1.8676680133551384,False,False,2.305012497477934,False,True,True
-2003-12-01,mieres,49.0,Mieres,2003,12,Winter,True,2.673223585369844,False,False,1.7573585198803372,False,False,True
-2005-12-01,mieres,51.0,Mieres,2005,12,Winter,True,2.9033823202311884,False,False,1.9551175349052343,False,True,True
-2006-01-01,mieres,48.0,Mieres,2006,1,Winter,True,2.5581442179391716,False,False,2.032144048770398,False,True,True
-2006-02-01,mieres,47.0,Mieres,2006,2,Winter,False,2.4430648505084993,False,True,2.381703042940918,False,True,True
-2024-06-01,mieres,12.0,Mieres,2024,6,Summer,False,-1.5847130095650273,False,False,-1.8164177264044874,False,True,True
-2025-03-01,mieres,7.0,Mieres,2025,3,Spring,False,-2.160109846718388,False,False,-1.8681457710039078,False,True,True
-2025-04-01,mieres,9.0,Mieres,2025,4,Spring,False,-1.9299511118570438,False,True,-2.2848948344797155,False,True,True
-1995-11-01,oviedo_deportes,104.0,Oviedo Deportes,1995,11,Autumn,False,2.244501607936387,False,False,2.323239690653181,False,True,True
-1995-12-01,oviedo_deportes,116.0,Oviedo Deportes,1995,12,Winter,False,2.694473290673038,False,False,2.1264530484262494,False,True,True
-1996-06-01,oviedo_deportes,95.0,Oviedo Deportes,1996,6,Summer,False,1.9070228458838994,False,False,2.062297400630555,False,True,True
-1997-01-01,oviedo_deportes,111.0,Oviedo Deportes,1997,1,Winter,False,2.5069850895327668,False,False,2.037791160309305,False,True,True
-1997-02-01,oviedo_deportes,110.0,Oviedo Deportes,1997,2,Winter,False,2.4694874493047125,False,False,1.9319146568914687,False,True,True
-1997-03-01,oviedo_deportes,120.0,Oviedo Deportes,1997,3,Spring,False,2.844463851585255,False,False,2.5079602105768553,False,True,True
-1997-08-01,oviedo_deportes,90.0,Oviedo Deportes,1997,8,Summer,False,1.7195346447436284,False,False,2.06117604691286,False,True,True
-1997-09-01,oviedo_deportes,98.0,Oviedo Deportes,1997,9,Autumn,False,2.019515766568062,False,False,2.347914144441755,False,True,True
-1998-02-01,oviedo_deportes,130.0,Oviedo Deportes,1998,2,Winter,False,3.219440253865797,True,False,2.5804187647814043,False,True,True
-1998-03-01,oviedo_deportes,101.0,Oviedo Deportes,1998,3,Spring,False,2.132008687252225,False,False,1.858646556058276,False,True,True
-1998-05-01,oviedo_deportes,96.0,Oviedo Deportes,1998,5,Spring,False,1.9445204861119536,False,False,2.0519261345082564,False,True,True
-1998-12-01,oviedo_deportes,117.0,Oviedo Deportes,1998,12,Winter,False,2.731970930901092,False,False,2.1595925764536714,False,True,True
-2000-09-01,oviedo_purificacion,90.0,Oviedo Purificación,2000,9,Autumn,True,3.9742064557709154,True,True,3.0058210923888464,True,True,True
-2000-10-01,oviedo_purificacion,64.0,Oviedo Purificación,2000,10,Autumn,True,2.33841372409288,False,True,2.574669142544934,False,False,True
-2000-11-01,oviedo_purificacion,50.0,Oviedo Purificación,2000,11,Autumn,True,1.4576022531893222,False,True,1.9581634914442823,False,False,True
-2000-12-01,oviedo_purificacion,53.0,Oviedo Purificación,2000,12,Winter,True,1.6463475683829416,False,True,1.880329946117459,False,False,True
-2001-02-01,oviedo_purificacion,75.0,Oviedo Purificación,2001,2,Winter,True,3.030479879802818,True,True,2.7742997523701165,False,True,True
-2001-03-01,oviedo_purificacion,54.0,Oviedo Purificación,2001,3,Spring,True,1.7092626734474814,False,False,1.2422600678119062,False,False,True
-2001-04-01,oviedo_purificacion,58.0,Oviedo Purificación,2001,4,Spring,True,1.9609230937056408,False,True,2.0751718167807387,False,False,True
-2001-05-01,oviedo_purificacion,64.0,Oviedo Purificación,2001,5,Spring,True,2.33841372409288,False,True,2.793984962406015,False,False,True
-2001-06-01,oviedo_purificacion,71.0,Oviedo Purificación,2001,6,Summer,True,2.7788194595446587,False,True,2.313579028470555,False,True,True
-2001-07-01,oviedo_purificacion,60.0,Oviedo Purificación,2001,7,Summer,True,2.086753303834721,False,True,2.250659309638838,False,False,True
-2001-08-01,oviedo_purificacion,59.0,Oviedo Purificación,2001,8,Summer,True,2.023838198770181,False,True,1.8869037940062157,False,False,True
-2001-09-01,oviedo_purificacion,60.0,Oviedo Purificación,2001,9,Autumn,True,2.086753303834721,False,True,1.4998987014124705,False,False,True
-2001-10-01,oviedo_purificacion,63.0,Oviedo Purificación,2001,10,Autumn,True,2.27549861902834,False,True,2.506914691425331,False,False,True
-2001-11-01,oviedo_purificacion,56.0,Oviedo Purificación,2001,11,Autumn,True,1.8350928835765612,False,True,2.3896232437964118,False,False,True
-2001-12-01,oviedo_purificacion,77.0,Oviedo Purificación,2001,12,Winter,True,3.1563100899318974,True,True,3.45950341365083,True,True,True
-2002-01-01,oviedo_purificacion,76.0,Oviedo Purificación,2002,1,Winter,True,3.093394984867358,True,True,3.930759755624037,True,True,True
-2002-02-01,oviedo_purificacion,59.0,Oviedo Purificación,2002,2,Winter,True,2.023838198770181,False,True,1.8413096982181612,False,False,True
-2002-03-01,oviedo_purificacion,76.0,Oviedo Purificación,2002,3,Spring,True,3.093394984867358,True,True,2.392054175883768,False,True,True
-2002-04-01,oviedo_purificacion,75.0,Oviedo Purificación,2002,4,Spring,True,3.030479879802818,True,True,3.186960838619631,True,True,True
-2002-05-01,oviedo_purificacion,47.0,Oviedo Purificación,2002,5,Spring,False,1.2688569379957026,False,True,1.5157894736842106,False,False,True
-2002-06-01,oviedo_purificacion,70.0,Oviedo Purificación,2002,6,Summer,True,2.7159043544801187,False,True,2.2562998921359774,False,True,True
-2002-07-01,oviedo_purificacion,67.0,Oviedo Purificación,2002,7,Summer,True,2.5271590392864995,False,True,2.7365667762512564,False,False,True
-2002-08-01,oviedo_purificacion,56.0,Oviedo Purificación,2002,8,Summer,True,1.8350928835765612,False,True,1.704300201037872,False,False,True
-2002-09-01,oviedo_purificacion,70.0,Oviedo Purificación,2002,9,Autumn,True,2.7159043544801187,False,True,2.001872831737929,False,False,True
-2002-10-01,oviedo_purificacion,59.0,Oviedo Purificación,2002,10,Autumn,True,2.023838198770181,False,True,2.2358968869469167,False,False,True
-2002-11-01,oviedo_purificacion,44.0,Oviedo Purificación,2002,11,Autumn,False,1.0801116228020833,False,True,1.5267037390921523,False,False,True
-2002-12-01,oviedo_purificacion,43.0,Oviedo Purificación,2002,12,Winter,False,1.0171965177375435,False,True,1.2223410013118878,False,False,True
-2003-02-01,oviedo_purificacion,63.0,Oviedo Purificación,2003,2,Winter,True,2.27549861902834,False,True,2.07455721175615,False,False,True
-2003-03-01,oviedo_purificacion,90.0,Oviedo Purificación,2003,3,Spring,True,3.9742064557709154,True,True,3.1237413355658616,True,True,True
-2003-04-01,oviedo_purificacion,50.0,Oviedo Purificación,2003,4,Spring,True,1.4576022531893222,False,True,1.551976982974201,False,False,True
-2003-05-01,oviedo_purificacion,46.0,Oviedo Purificación,2003,5,Spring,False,1.2059418329311629,False,True,1.4406015037593987,False,False,True
-2003-06-01,oviedo_purificacion,55.0,Oviedo Purificación,2003,6,Summer,True,1.7721777785120212,False,False,1.3971128471173104,False,False,True
-2003-08-01,oviedo_purificacion,79.0,Oviedo Purificación,2003,8,Summer,True,3.282140300060977,True,True,3.1042610804618387,True,True,True
-2003-09-01,oviedo_purificacion,59.0,Oviedo Purificación,2003,9,Autumn,True,2.023838198770181,False,True,1.4497012883799245,False,False,True
-2003-11-01,oviedo_purificacion,57.0,Oviedo Purificación,2003,11,Autumn,True,1.898007988641101,False,True,2.461533202521767,False,False,True
-2003-12-01,oviedo_purificacion,46.0,Oviedo Purificación,2003,12,Winter,False,1.2059418329311629,False,True,1.4197376847535592,False,False,True
-2004-02-01,oviedo_purificacion,61.0,Oviedo Purificación,2004,2,Winter,True,2.1496684088992604,False,True,1.9579334549871557,False,False,True
-2004-03-01,oviedo_purificacion,49.0,Oviedo Purificación,2004,3,Spring,True,1.3946871481247824,False,False,0.9809432250683013,False,False,True
-2004-05-01,oviedo_purificacion,59.0,Oviedo Purificación,2004,5,Spring,True,2.023838198770181,False,True,2.4180451127819547,False,False,True
-2004-06-01,oviedo_purificacion,60.0,Oviedo Purificación,2004,6,Summer,True,2.086753303834721,False,True,1.6835085287901992,False,False,True
-2004-08-01,oviedo_purificacion,44.0,Oviedo Purificación,2004,8,Summer,False,1.0801116228020833,False,True,0.9738858291644984,False,False,True
-2006-07-01,oviedo_purificacion,48.0,Oviedo Purificación,2006,7,Summer,True,1.3317720430602424,False,False,1.417675081160407,False,False,True
-1995-05-01,oviedo_toros,89.0,Oviedo Toros,1995,5,Spring,False,2.8397267747938906,False,False,2.6189124688557763,False,True,True
-1995-06-01,oviedo_toros,78.0,Oviedo Toros,1995,6,Summer,False,2.268402621076569,False,False,2.0872730583302883,False,True,True
-1995-07-01,oviedo_toros,89.0,Oviedo Toros,1995,7,Summer,False,2.8397267747938906,False,True,3.009510088418426,True,True,True
-1995-08-01,oviedo_toros,82.0,Oviedo Toros,1995,8,Summer,False,2.4761568587919585,False,True,2.4231145875005633,False,True,True
-1995-09-01,oviedo_toros,73.0,Oviedo Toros,1995,9,Autumn,False,2.008709823932332,False,True,1.984765869525491,False,False,True
-1995-10-01,oviedo_toros,85.0,Oviedo Toros,1995,10,Autumn,False,2.631972537078501,False,True,2.878636402130084,False,True,True
-1995-11-01,oviedo_toros,73.0,Oviedo Toros,1995,11,Autumn,False,2.008709823932332,False,False,2.4705698051570915,False,True,True
-1996-07-01,oviedo_toros,64.0,Oviedo Toros,1996,7,Summer,False,1.5412627890727053,False,True,1.6481514838865685,False,False,True
-1996-09-01,oviedo_toros,68.0,Oviedo Toros,1996,9,Autumn,False,1.749017026788095,False,True,1.7321889321064015,False,False,True
-1996-10-01,oviedo_toros,71.0,Oviedo Toros,1996,10,Autumn,False,1.9048327050746372,False,True,2.1140536612950434,False,False,True
-1996-12-01,oviedo_toros,71.0,Oviedo Toros,1996,12,Winter,False,1.9048327050746372,False,False,2.257110575082255,False,True,True
-1997-01-01,oviedo_toros,76.0,Oviedo Toros,1997,1,Winter,False,2.1645255022188743,False,False,2.2330918275835026,False,True,True
-1997-02-01,oviedo_toros,82.0,Oviedo Toros,1997,2,Winter,False,2.4761568587919585,False,False,2.1552824366285956,False,True,True
-1997-03-01,oviedo_toros,97.0,Oviedo Toros,1997,3,Spring,True,3.2552352502246698,True,False,2.636874698827442,False,True,True
-1997-07-01,oviedo_toros,61.0,Oviedo Toros,1997,7,Summer,False,1.3854471107861632,False,True,1.4847884513427456,False,False,True
-1997-09-01,oviedo_toros,83.0,Oviedo Toros,1997,9,Autumn,False,2.528095418220806,False,True,2.4899197443636703,False,True,True
-1998-02-01,oviedo_toros,84.0,Oviedo Toros,1998,2,Winter,False,2.5800339776496535,False,False,2.249386317664492,False,True,True
-2000-07-01,oviedo_toros,60.0,Oviedo Toros,2000,7,Summer,False,1.3335085513573157,False,True,1.4303341071614715,False,False,True
-2000-09-01,oviedo_toros,76.0,Oviedo Toros,2000,9,Autumn,False,2.1645255022188743,False,True,2.136312031976945,False,False,True
-2001-07-01,oviedo_toros,58.0,Oviedo Toros,2001,7,Summer,False,1.229631432499621,False,True,1.3214254187989227,False,False,True
-1996-10-01,oviedo_trubia,66.0,Oviedo Trubia,1996,10,Autumn,False,2.6067254391753245,False,True,3.147505521340164,True,True,True
-1996-11-01,oviedo_trubia,59.0,Oviedo Trubia,1996,11,Autumn,False,2.1079250037871815,False,True,2.9093390216315624,False,True,True
-1997-01-01,oviedo_trubia,95.0,Oviedo Trubia,1997,1,Winter,True,4.673184385783346,True,True,3.9539332045773787,True,True,True
-1997-02-01,oviedo_trubia,82.0,Oviedo Trubia,1997,2,Winter,True,3.7468407200625093,True,True,2.968023953818752,False,True,True
-1997-03-01,oviedo_trubia,103.0,Oviedo Trubia,1997,3,Spring,True,5.243242026226938,True,True,3.5113337636202577,True,True,True
-1997-04-01,oviedo_trubia,83.0,Oviedo Trubia,1997,4,Spring,True,3.818097925117958,True,True,3.7376163706944356,True,True,True
-1997-08-01,oviedo_trubia,57.0,Oviedo Trubia,1997,8,Summer,False,1.9654105936762833,False,True,2.2863300857587294,False,False,True
-1997-09-01,oviedo_trubia,67.0,Oviedo Trubia,1997,9,Autumn,True,2.6779826442307737,False,True,2.9168169296086655,False,True,True
-1997-12-01,oviedo_trubia,58.0,Oviedo Trubia,1997,12,Winter,False,2.0366677987317323,False,False,2.5150492929470447,False,True,True
-1998-01-01,oviedo_trubia,54.0,Oviedo Trubia,1998,1,Winter,False,1.7516389785099364,False,True,1.4209447453949955,False,False,True
-1998-02-01,oviedo_trubia,80.0,Oviedo Trubia,1998,2,Winter,True,3.604326309951611,True,True,2.8478945823452784,False,True,True
-1998-03-01,oviedo_trubia,73.0,Oviedo Trubia,1998,3,Spring,True,3.105525874563468,True,True,1.9846669098723198,False,True,True
-1998-05-01,oviedo_trubia,64.0,Oviedo Trubia,1998,5,Spring,False,2.4642110290644266,False,True,2.6824907699616416,False,True,True
-1999-01-01,oviedo_trubia,58.0,Oviedo Trubia,1999,1,Winter,False,2.0366677987317323,False,True,1.6680655706810816,False,False,True
-2003-08-01,oviedo_trubia,54.0,Oviedo Trubia,2003,8,Summer,False,1.7516389785099364,False,True,2.061317961934058,False,False,True
-1996-06-01,san_martin,79.0,San Martín,1996,6,Summer,False,2.542423028167817,False,False,2.3683159275367185,False,True,True
-1996-07-01,san_martin,77.0,San Martín,1996,7,Summer,False,2.43445454654326,False,True,2.8145853354511554,False,True,True
-1996-09-01,san_martin,74.0,San Martín,1996,9,Autumn,False,2.2725018241064254,False,False,2.657835139563661,False,True,True
-1996-12-01,san_martin,79.0,San Martín,1996,12,Winter,False,2.542423028167817,False,False,2.0342294854240177,False,True,True
-1997-01-01,san_martin,89.0,San Martín,1997,1,Winter,True,3.0822654362905992,True,False,2.554959146805992,False,True,True
-1997-02-01,san_martin,89.0,San Martín,1997,2,Winter,True,3.0822654362905992,True,False,2.543883334940794,False,True,True
-1997-03-01,san_martin,96.0,San Martín,1997,3,Spring,True,3.4601551219765465,True,True,2.5519173201121266,False,True,True
-1998-02-01,san_martin,80.0,San Martín,1998,2,Winter,False,2.5964072689800948,False,False,2.1099929366881,False,True,True
-2001-06-01,san_martin,75.0,San Martín,2001,6,Summer,False,2.326486064918704,False,False,2.1616006170820463,False,True,True
-2001-12-01,san_martin,80.0,San Martín,2001,12,Winter,False,2.5964072689800948,False,False,2.082282150434034,False,True,True
-2003-08-01,san_martin,66.0,San Martín,2003,8,Summer,False,1.8406278976081998,False,True,2.3459119703053126,False,True,True
-1995-12-01,siero,102.0,Siero,1995,12,Winter,False,2.5091676872034063,False,False,1.8863648622800793,False,True,True
-1996-06-01,siero,91.0,Siero,1996,6,Summer,False,2.0471182435487902,False,False,2.3107571188239677,False,True,True
-1996-09-01,siero,84.0,Siero,1996,9,Autumn,False,1.7530867794049434,False,False,2.023562448288917,False,True,True
-1997-01-01,siero,114.0,Siero,1997,1,Winter,True,3.0132216257357154,True,False,2.4496770703651034,False,True,True
-1997-02-01,siero,118.0,Siero,1997,2,Winter,True,3.1812396052464846,True,True,2.4193529304595875,False,True,True
-1997-03-01,siero,134.0,Siero,1997,3,Spring,True,3.853311523289563,True,True,3.2853201324831462,True,True,True
-1997-04-01,siero,99.0,Siero,1997,4,Spring,False,2.383154202570329,False,True,2.663801784721448,False,True,True
-1997-08-01,siero,86.0,Siero,1997,8,Summer,False,1.8370957691603282,False,False,2.1472119612700236,False,True,True
-1997-09-01,siero,95.0,Siero,1997,9,Autumn,False,2.2151362230595595,False,False,2.5174793180635793,False,True,True
-1998-02-01,siero,126.0,Siero,1998,2,Winter,True,3.5172755642680236,True,True,2.6990729895523513,False,True,True
-1998-03-01,siero,96.0,Siero,1998,3,Spring,False,2.257140717937252,False,False,1.8810213131990117,False,True,True
+1997-03-01,aviles_guitarra,104.0,Avilés-Plaza de la Guitarra,1997,3,Spring,True,3.0584793526621437,True,True,2.4750317984435597,False,True,True
+1997-09-01,aviles_guitarra,83.0,Avilés-Plaza de la Guitarra,1997,9,Autumn,False,2.0661727182428704,False,False,2.265930335927586,False,True,True
+1998-07-01,aviles_guitarra,79.0,Avilés-Plaza de la Guitarra,1998,7,Summer,False,1.8771619307344374,False,False,2.456239315590882,False,True,True
+1998-10-01,aviles_guitarra,96.0,Avilés-Plaza de la Guitarra,1998,10,Autumn,False,2.6804577776452776,False,True,2.46281131777537,False,True,True
+1998-11-01,aviles_guitarra,99.0,Avilés-Plaza de la Guitarra,1998,11,Autumn,True,2.822215868276602,False,True,2.940927305599582,False,True,True
+1998-12-01,aviles_guitarra,127.0,Avilés-Plaza de la Guitarra,1998,12,Winter,True,4.1452913808356335,True,True,3.1958796246060897,True,True,True
+1999-01-01,aviles_guitarra,104.0,Avilés-Plaza de la Guitarra,1999,1,Winter,True,3.0584793526621437,True,True,2.6203213830947143,False,True,True
+1999-03-01,aviles_guitarra,100.0,Avilés-Plaza de la Guitarra,1999,3,Spring,True,2.8694685651537104,False,True,2.3120220202804274,False,True,True
+1999-04-01,aviles_guitarra,88.0,Avilés-Plaza de la Guitarra,1999,4,Spring,False,2.3024362026284115,False,True,2.3809254820799737,False,True,True
+2000-06-01,aviles_guitarra,80.0,Avilés-Plaza de la Guitarra,2000,6,Summer,False,1.9244146276115455,False,False,2.1723644890714144,False,True,True
+2001-12-01,aviles_guitarra,102.0,Avilés-Plaza de la Guitarra,2001,12,Winter,True,2.963973958907927,False,False,2.2435912978462293,False,True,True
+2002-01-01,aviles_guitarra,99.0,Avilés-Plaza de la Guitarra,2002,1,Winter,True,2.822215868276602,False,True,2.4146446654263696,False,False,True
+1995-08-01,aviles_llano,86.0,Avilés-Llano Ponte,1995,8,Summer,False,1.898175509997615,False,True,2.44806889866537,False,False,True
+1995-10-01,aviles_llano,92.0,Avilés-Llano Ponte,1995,10,Autumn,False,2.1516410825492254,False,True,2.6755917494834573,False,True,True
+1995-11-01,aviles_llano,88.0,Avilés-Llano Ponte,1995,11,Autumn,False,1.982664034181485,False,True,2.1637998216784333,False,False,True
+1996-04-01,aviles_llano,88.0,Avilés-Llano Ponte,1996,4,Spring,False,1.982664034181485,False,True,1.8069386648189303,False,False,True
+1996-07-01,aviles_llano,89.0,Avilés-Llano Ponte,1996,7,Summer,False,2.02490829627342,False,False,2.723306355317607,False,True,True
+1996-08-01,aviles_llano,80.0,Avilés-Llano Ponte,1996,8,Summer,False,1.6447099374460046,False,True,2.1492888362298324,False,False,True
+1996-09-01,aviles_llano,92.0,Avilés-Llano Ponte,1996,9,Autumn,False,2.1516410825492254,False,True,2.3392508208811953,False,True,True
+1996-12-01,aviles_llano,93.0,Avilés-Llano Ponte,1996,12,Winter,True,2.1938853446411604,False,False,1.6463794351461412,False,False,True
+1997-01-01,aviles_llano,96.0,Avilés-Llano Ponte,1997,1,Winter,True,2.3206181309169653,False,False,2.134670686937644,False,False,True
+1997-02-01,aviles_llano,102.0,Avilés-Llano Ponte,1997,2,Winter,True,2.5740837034685757,False,False,2.2327687965011163,False,False,True
+1997-03-01,aviles_llano,123.0,Avilés-Llano Ponte,1997,3,Spring,True,3.4612132073992123,True,True,2.8866491542428356,False,True,True
+1997-04-01,aviles_llano,101.0,Avilés-Llano Ponte,1997,4,Spring,True,2.5318394413766407,False,True,2.325868031004043,False,True,True
+1997-08-01,aviles_llano,87.0,Avilés-Llano Ponte,1997,8,Summer,False,1.94041977208955,False,True,2.497865575737959,False,False,True
+1997-09-01,aviles_llano,106.0,Avilés-Llano Ponte,1997,9,Autumn,True,2.743060751836316,False,True,2.9646393280550347,False,True,True
+1997-10-01,aviles_llano,96.0,Avilés-Llano Ponte,1997,10,Autumn,True,2.3206181309169653,False,True,2.8709149986590905,False,True,True
+1998-02-01,aviles_llano,102.0,Avilés-Llano Ponte,1998,2,Winter,True,2.5740837034685757,False,False,2.2327687965011163,False,False,True
+1998-05-01,aviles_llano,90.0,Avilés-Llano Ponte,1998,5,Spring,False,2.067152558365355,False,True,2.2604878729652094,False,False,True
+1998-11-01,aviles_llano,102.0,Avilés-Llano Ponte,1998,11,Autumn,True,2.5740837034685757,False,True,2.7804046296944804,False,True,True
+1998-12-01,aviles_llano,151.0,Avilés-Llano Ponte,1998,12,Winter,True,4.644052545973394,True,True,3.5951550930742266,True,True,True
+1999-01-01,aviles_llano,116.0,Avilés-Llano Ponte,1999,1,Winter,True,3.165503372755667,True,True,2.9309978986713014,False,True,True
+1999-03-01,aviles_llano,93.0,Avilés-Llano Ponte,1999,3,Spring,True,2.1938853446411604,False,False,1.7744326953450205,False,False,True
+1999-06-01,aviles_llano,121.0,Avilés-Llano Ponte,1999,6,Summer,True,3.376724683215342,True,True,3.0662569005815583,True,True,True
+2002-04-01,aviles_llano,98.0,Avilés-Llano Ponte,2002,4,Spring,True,2.4051066551008358,False,True,2.20611510034594,False,False,True
+1995-11-01,aviles_llaranes,69.0,Avilés-Llaranes,1995,11,Autumn,False,1.833711849025748,False,True,2.290284291567502,False,False,True
+1998-07-01,aviles_llaranes,89.0,Avilés-Llaranes,1998,7,Summer,True,2.9413739506300476,False,True,3.114505456853997,True,True,True
+1998-08-01,aviles_llaranes,118.0,Avilés-Llaranes,1998,8,Summer,True,4.547483997956282,True,True,3.8313556568837006,True,True,True
+1998-09-01,aviles_llaranes,80.0,Avilés-Llaranes,1998,9,Autumn,False,2.442926004908113,False,False,2.7165259820144207,False,True,True
+1998-10-01,aviles_llaranes,96.0,Avilés-Llaranes,1998,10,Autumn,True,3.3290556861915523,True,True,3.376000579482143,True,True,True
+1998-11-01,aviles_llaranes,74.0,Avilés-Llaranes,1998,11,Autumn,False,2.110627374426823,False,True,2.6202044265051994,False,True,True
+1998-12-01,aviles_llaranes,85.0,Avilés-Llaranes,1998,12,Winter,True,2.719841530309188,False,True,2.889257708219839,False,True,True
+1999-02-01,aviles_llaranes,94.0,Avilés-Llaranes,1999,2,Winter,True,3.2182894760311225,True,True,3.0547587551938724,True,True,True
+1999-03-01,aviles_llaranes,144.0,Avilés-Llaranes,1999,3,Spring,True,5.987444730041871,True,True,4.114920748055305,True,True,True
+1999-04-01,aviles_llaranes,125.0,Avilés-Llaranes,1999,4,Spring,True,4.935165733517787,True,True,4.146656837357846,True,True,True
+2006-07-01,aviles_llaranes,72.0,Avilés-Llaranes,2006,7,Summer,False,1.9998611642663928,False,False,2.170154812980312,False,True,True
+2020-06-01,aviles_llaranes,11.0,Avilés-Llaranes,2020,6,Summer,False,-1.378508245626721,False,False,-1.5990717687752336,False,True,True
+1998-01-01,cangas,64.0,Cangas del Narcea,1998,1,Winter,True,3.273403303458449,True,True,3.517227091453894,True,True,True
+1998-02-01,cangas,75.0,Cangas del Narcea,1998,2,Winter,True,4.157248031250979,True,True,3.0502833272778855,True,True,True
+1998-03-01,cangas,72.0,Cangas del Narcea,1998,3,Spring,True,3.916199469125744,True,True,3.5005468820692878,True,True,True
+1998-05-01,cangas,54.0,Cangas del Narcea,1998,5,Spring,True,2.469908096374331,False,True,2.5393116582009743,False,False,True
+1998-06-01,cangas,49.0,Cangas del Narcea,1998,6,Summer,True,2.068160492832272,False,False,1.6803393036733822,False,False,True
+2000-07-01,cangas,75.0,Cangas del Narcea,2000,7,Summer,True,4.157248031250979,True,True,3.62933914441457,True,True,True
+2000-08-01,cangas,71.0,Cangas del Narcea,2000,8,Summer,True,3.835849948417332,True,True,3.513737432169324,True,True,True
+2000-09-01,cangas,93.0,Cangas del Narcea,2000,9,Autumn,True,5.603539404002391,True,True,4.144702420779932,True,True,True
+2000-10-01,cangas,39.0,Cangas del Narcea,2000,10,Autumn,False,1.2646652857481537,False,True,2.6805357084924353,False,False,True
+2000-11-01,cangas,42.0,Cangas del Narcea,2000,11,Autumn,False,1.5057138478733891,False,True,2.9054692302507403,False,False,True
+2001-01-01,cangas,47.0,Cangas del Narcea,2001,1,Winter,False,1.9074614514154482,False,True,2.025274716768077,False,False,True
+2001-02-01,cangas,67.0,Cangas del Narcea,2001,2,Winter,True,3.5144518655836845,True,True,2.5463445408809036,False,True,True
+2001-04-01,cangas,63.0,Cangas del Narcea,2001,4,Spring,True,3.193053782750037,True,True,3.4744737009436477,True,True,True
+2001-05-01,cangas,62.0,Cangas del Narcea,2001,5,Spring,True,3.1127042620416256,True,True,3.1834297373543925,True,True,True
+2001-06-01,cangas,74.0,Cangas del Narcea,2001,6,Summer,True,4.076898510542567,True,True,3.4167789656570045,True,True,True
+2003-03-01,cangas,52.0,Cangas del Narcea,2003,3,Spring,True,2.3092090549575075,False,True,2.0072865222038,False,False,True
+2003-08-01,cangas,50.0,Cangas del Narcea,2003,8,Summer,True,2.1485100135406836,False,True,1.9702936365422516,False,False,True
+2004-02-01,cangas,51.0,Cangas del Narcea,2004,2,Winter,True,2.2288595342490956,False,True,1.5384669680869398,False,False,True
+2015-06-01,castrillon,27.0,Castrillón-Salinas,2015,6,Summer,False,1.5727716937198586,False,False,1.572698791067899,False,True,True
+2017-01-01,castrillon,25.0,Castrillón-Salinas,2017,1,Winter,False,1.1094240163169125,False,True,1.754256587153093,False,False,True
+2020-01-01,castrillon,11.0,Castrillón-Salinas,2020,1,Winter,False,-2.134009725503709,False,True,-1.9763143829952574,False,True,True
+2020-02-01,castrillon,36.0,Castrillón-Salinas,2020,2,Winter,True,3.657836242033115,True,False,2.231518495721684,False,True,True
+2020-11-01,castrillon,30.0,Castrillón-Salinas,2020,11,Autumn,False,2.2677932098242772,False,False,1.8836187517381446,False,True,True
+2025-03-01,castrillon,9.0,Castrillón-Salinas,2025,3,Spring,False,-2.597357402906655,False,False,-1.8286287755246446,False,True,True
+1995-02-01,gijon_argentina,97.0,Gijón-Avenida de Argentina,1995,2,Winter,True,2.7184452041039937,False,True,2.4948734306328717,False,True,True
+1995-05-01,gijon_argentina,105.0,Gijón-Avenida de Argentina,1995,5,Spring,True,3.1227936442877757,True,True,3.35392812379627,True,True,True
+1995-06-01,gijon_argentina,110.0,Gijón-Avenida de Argentina,1995,6,Summer,True,3.3755114194026397,True,True,3.3978685820583103,True,True,True
+1995-07-01,gijon_argentina,82.0,Gijón-Avenida de Argentina,1995,7,Summer,False,1.960291878759402,False,True,2.8805928301707273,False,True,True
+1995-10-01,gijon_argentina,117.0,Gijón-Avenida de Argentina,1995,10,Autumn,True,3.729316304563449,True,True,3.619403424905485,True,True,True
+1995-11-01,gijon_argentina,139.0,Gijón-Avenida de Argentina,1995,11,Autumn,True,4.84127451506885,True,True,4.286806821471491,True,True,True
+1995-12-01,gijon_argentina,118.0,Gijón-Avenida de Argentina,1995,12,Winter,True,3.7798598595864217,True,True,3.232398248911056,True,True,True
+1996-01-01,gijon_argentina,95.0,Gijón-Avenida de Argentina,1996,1,Winter,True,2.617358094058048,False,True,2.1934592879608377,False,False,True
+1996-03-01,gijon_argentina,88.0,Gijón-Avenida de Argentina,1996,3,Spring,False,2.2635532088972385,False,False,1.8286087333645367,False,True,True
+1996-10-01,gijon_argentina,79.0,Gijón-Avenida de Argentina,1996,10,Autumn,False,1.8086612136904836,False,True,1.7050082249554765,False,False,True
+1996-12-01,gijon_argentina,84.0,Gijón-Avenida de Argentina,1996,12,Winter,False,2.0613789888053473,False,True,1.6419273304888289,False,False,True
+1997-01-01,gijon_argentina,98.0,Gijón-Avenida de Argentina,1997,1,Winter,True,2.7689887591269664,False,True,2.3352586762734573,False,False,True
+1997-02-01,gijon_argentina,96.0,Gijón-Avenida de Argentina,1997,2,Winter,True,2.6679016490810206,False,True,2.4427216596621237,False,True,True
+1997-03-01,gijon_argentina,110.0,Gijón-Avenida de Argentina,1997,3,Spring,True,3.3755114194026397,True,False,2.864280936332062,False,True,True
+1998-02-01,gijon_argentina,86.0,Gijón-Avenida de Argentina,1998,2,Winter,False,2.162466098851293,False,True,1.9212039499546456,False,False,True
+1998-12-01,gijon_argentina,86.0,Gijón-Avenida de Argentina,1998,12,Winter,False,2.162466098851293,False,True,1.7354844433371952,False,False,True
+2001-06-01,gijon_argentina,80.0,Gijón-Avenida de Argentina,2001,6,Summer,False,1.8592047687134563,False,False,1.9718677782161496,False,True,True
+2001-07-01,gijon_argentina,71.0,Gijón-Avenida de Argentina,2001,7,Summer,False,1.4043127735067014,False,True,2.1991622681948564,False,False,True
+2001-10-01,gijon_argentina,85.0,Gijón-Avenida de Argentina,2001,10,Autumn,False,2.1119225438283205,False,True,2.007281151263373,False,True,True
+2015-12-01,gijon_barbara,42.0,Gijón-Santa Bárbara,2015,12,Winter,True,4.538226565638783,True,True,2.5174401993840685,False,True,True
+2017-10-01,gijon_barbara,30.0,Gijón-Santa Bárbara,2017,10,Autumn,False,2.0315181463892515,False,True,2.497421350525749,False,True,True
+2019-06-01,gijon_barbara,13.0,Gijón-Santa Bárbara,2019,6,Summer,False,-1.5196521142142512,False,False,-1.730330313565302,False,True,True
+2019-10-01,gijon_barbara,12.0,Gijón-Santa Bárbara,2019,10,Autumn,False,-1.7285444824850453,False,True,-1.5892681321527493,False,False,True
+2019-11-01,gijon_barbara,12.0,Gijón-Santa Bárbara,2019,11,Autumn,False,-1.7285444824850453,False,False,-1.5621441303853303,False,True,True
+2025-10-01,gijon_barbara,22.0,Gijón-Santa Bárbara,2025,10,Autumn,False,0.3603792002228974,False,True,0.6811149137797496,False,False,True
+1999-01-01,gijon_castilla,67.0,Gijón-Avenida de Castilla,1999,1,Winter,True,2.434686840046397,False,False,1.9683012627480394,False,False,True
+1999-08-01,gijon_castilla,54.0,Gijón-Avenida de Castilla,1999,8,Summer,False,1.5409356660638778,False,True,1.678380869534037,False,False,True
+1999-09-01,gijon_castilla,65.0,Gijón-Avenida de Castilla,1999,9,Autumn,False,2.297186659433702,False,False,2.150971044690606,False,True,True
+1999-12-01,gijon_castilla,63.0,Gijón-Avenida de Castilla,1999,12,Winter,False,2.159686478821006,False,True,2.202686739358489,False,False,True
+2000-01-01,gijon_castilla,69.0,Gijón-Avenida de Castilla,2000,1,Winter,True,2.572187020659092,False,False,2.0896942921686232,False,False,True
+2000-02-01,gijon_castilla,68.0,Gijón-Avenida de Castilla,2000,2,Winter,True,2.503436930352745,False,False,2.407413725017376,False,True,True
+2000-03-01,gijon_castilla,68.0,Gijón-Avenida de Castilla,2000,3,Spring,True,2.503436930352745,False,False,2.2032851838907077,False,True,True
+2000-05-01,gijon_castilla,76.0,Gijón-Avenida de Castilla,2000,5,Spring,True,3.0534376528035256,True,True,2.973014611906156,False,True,True
+2000-06-01,gijon_castilla,76.0,Gijón-Avenida de Castilla,2000,6,Summer,True,3.0534376528035256,True,True,3.010796487423303,True,True,True
+2000-07-01,gijon_castilla,71.0,Gijón-Avenida de Castilla,2000,7,Summer,True,2.7096872012717874,False,True,2.873630304856457,False,True,True
+2000-08-01,gijon_castilla,73.0,Gijón-Avenida de Castilla,2000,8,Summer,True,2.8471873818844826,False,True,2.920242653389542,False,True,True
+2000-09-01,gijon_castilla,83.0,Gijón-Avenida de Castilla,2000,9,Autumn,True,3.534688284947959,True,True,3.249339237724107,True,True,True
+2000-12-01,gijon_castilla,68.0,Gijón-Avenida de Castilla,2000,12,Winter,True,2.503436930352745,False,True,2.5716231038912385,False,True,True
+2001-05-01,gijon_castilla,59.0,Gijón-Avenida de Castilla,2001,5,Spring,False,1.8846861175956158,False,True,1.8635725738045905,False,False,True
+2001-08-01,gijon_castilla,59.0,Gijón-Avenida de Castilla,2001,8,Summer,False,1.8846861175956158,False,True,2.005186602127591,False,False,True
+2001-12-01,gijon_castilla,57.0,Gijón-Avenida de Castilla,2001,12,Winter,False,1.7471859369829206,False,True,1.75996310191919,False,False,True
+2002-01-01,gijon_castilla,70.0,Gijón-Avenida de Castilla,2002,1,Winter,True,2.64093711096544,False,False,2.1503908068789155,False,False,True
+2003-03-01,gijon_castilla,69.0,Gijón-Avenida de Castilla,2003,3,Spring,True,2.572187020659092,False,False,2.2709984401332117,False,True,True
+2003-08-01,gijon_castilla,56.0,Gijón-Avenida de Castilla,2003,8,Summer,False,1.678435846676573,False,True,1.8091031625714586,False,False,True
+1995-01-01,gijon_constitucion,81.0,Gijón-Avenida de la Constitución,1995,1,Winter,True,2.723098416826723,False,False,2.014628386924493,False,False,True
+1995-02-01,gijon_constitucion,89.0,Gijón-Avenida de la Constitución,1995,2,Winter,True,3.2056006825218666,True,False,2.418834407619968,False,True,True
+1995-07-01,gijon_constitucion,62.0,Gijón-Avenida de la Constitución,1995,7,Summer,False,1.5771555358007583,False,True,2.6824335527586567,False,False,True
+1995-10-01,gijon_constitucion,79.0,Gijón-Avenida de la Constitución,1995,10,Autumn,False,2.6024728504029375,False,True,2.9801697691371136,False,True,True
+1995-11-01,gijon_constitucion,97.0,Gijón-Avenida de la Constitución,1995,11,Autumn,True,3.6881029482170096,True,True,3.760138565615223,True,True,True
+1995-12-01,gijon_constitucion,94.0,Gijón-Avenida de la Constitución,1995,12,Winter,True,3.5071645985813307,True,True,2.9422018650048187,False,True,True
+1996-01-01,gijon_constitucion,85.0,Gijón-Avenida de la Constitución,1996,1,Winter,True,2.964349549674295,False,False,2.208583293740205,False,True,True
+1996-06-01,gijon_constitucion,66.0,Gijón-Avenida de la Constitución,1996,6,Summer,False,1.8184066686483298,False,False,2.437283448458495,False,True,True
+1996-10-01,gijon_constitucion,71.0,Gijón-Avenida de la Constitución,1996,10,Autumn,False,2.1199705847077945,False,True,2.437163747144871,False,True,True
+1996-12-01,gijon_constitucion,87.0,Gijón-Avenida de la Constitución,1996,12,Winter,True,3.0849751160980805,True,True,2.5644161817468034,False,True,True
+1997-01-01,gijon_constitucion,94.0,Gijón-Avenida de la Constitución,1997,1,Winter,True,3.5071645985813307,True,True,2.6449818340755575,False,True,True
+1997-02-01,gijon_constitucion,95.0,Gijón-Avenida de la Constitución,1997,2,Winter,True,3.567477381793224,True,True,2.72158291235467,False,True,True
+1997-03-01,gijon_constitucion,108.0,Gijón-Avenida de la Constitución,1997,3,Spring,True,4.351543563547831,True,True,3.2940532885531377,True,True,True
+1997-04-01,gijon_constitucion,81.0,Gijón-Avenida de la Constitución,1997,4,Spring,True,2.723098416826723,False,True,2.868274009690797,False,True,True
+2022-03-01,gijon_lauredal,44.0,Gijón-El Lauredal,2022,3,Spring,False,1.7717954111583263,False,False,1.4770829352375126,False,True,True
+2023-05-01,gijon_lauredal,33.0,Gijón-El Lauredal,2023,5,Spring,False,0.5587404616100946,False,True,1.410849658985386,False,False,True
+2023-08-01,gijon_lauredal,15.0,Gijón-El Lauredal,2023,8,Summer,False,-1.4262585467415574,False,True,-1.3585174346518942,False,False,True
+2024-05-01,gijon_lauredal,14.0,Gijón-El Lauredal,2024,5,Spring,False,-1.5365362694277602,False,True,-1.3814569577565234,False,False,True
+2024-06-01,gijon_lauredal,14.0,Gijón-El Lauredal,2024,6,Summer,False,-1.5365362694277602,False,True,-1.5387105178699034,False,False,True
+2025-08-01,gijon_lauredal,26.0,Gijón-El Lauredal,2025,8,Summer,False,-0.2132035971933256,False,True,1.4088328951945577,False,False,True
+2025-12-01,gijon_lauredal,60.0,Gijón-El Lauredal,2025,12,Winter,True,3.536238974137572,True,True,1.742834410750405,False,True,True
+2010-08-01,gijon_montevil,35.0,Gijón-Montevil,2010,8,Summer,False,2.435842033015219,False,True,2.6274563367895714,False,True,True
+2011-04-01,gijon_montevil,36.0,Gijón-Montevil,2011,4,Spring,True,2.6339258054262795,False,True,2.259323557560721,False,True,True
+2012-03-01,gijon_montevil,37.0,Gijón-Montevil,2012,3,Spring,True,2.8320095778373404,False,False,1.690449359626172,False,True,True
+2013-07-01,gijon_montevil,31.0,Gijón-Montevil,2013,7,Summer,False,1.643506943370977,False,True,2.2570801310595647,False,True,True
+2018-05-01,gijon_montevil,28.0,Gijón-Montevil,2018,5,Spring,False,1.0492556261377954,False,True,1.341100129300204,False,False,True
+2020-02-01,gijon_montevil,38.0,Gijón-Montevil,2020,2,Winter,True,3.030093350248401,True,True,2.3982661804455545,False,True,True
+2023-05-01,gijon_montevil,28.0,Gijón-Montevil,2023,5,Spring,False,1.0492556261377954,False,True,1.341100129300204,False,False,True
+2024-05-01,gijon_montevil,13.0,Gijón-Montevil,2024,5,Spring,False,-1.9220009600281123,False,True,-2.3361099026519696,False,False,True
+2024-06-01,gijon_montevil,15.0,Gijón-Montevil,2024,6,Summer,False,-1.5258334152059914,False,False,-2.399112407018859,False,True,True
+2024-07-01,gijon_montevil,15.0,Gijón-Montevil,2024,7,Summer,False,-1.5258334152059914,False,True,-1.6783416359160868,False,False,True
+2025-01-01,gijon_montevil,13.0,Gijón-Montevil,2025,1,Winter,False,-1.9220009600281123,False,True,-1.977733017492716,False,False,True
+2025-05-01,gijon_montevil,14.0,Gijón-Montevil,2025,5,Spring,False,-1.7239171876170518,False,True,-2.090962567188491,False,False,True
+2025-07-01,gijon_montevil,14.0,Gijón-Montevil,2025,7,Summer,False,-1.7239171876170518,False,True,-1.9243054963520652,False,False,True
+2025-11-01,gijon_montevil,9.0,Gijón-Montevil,2025,11,Autumn,True,-2.7143360496723545,False,True,-2.311655360675646,False,True,True
+2026-01-01,gijon_montevil,11.0,Gijón-Montevil,2026,1,Winter,False,-2.318168504850233,False,True,-2.426019168124398,False,False,True
+2001-12-01,langreo_merian,59.0,Langreo-Meriñán,2001,12,Winter,False,2.518337296679167,False,False,2.0986367471360214,False,True,True
+2002-01-01,langreo_merian,57.0,Langreo-Meriñán,2002,1,Winter,False,2.355131293182132,False,True,1.688797314830993,False,False,True
+2003-08-01,langreo_merian,59.0,Langreo-Meriñán,2003,8,Summer,False,2.518337296679167,False,True,2.7438266697636005,False,True,True
+2004-06-01,langreo_merian,53.0,Langreo-Meriñán,2004,6,Summer,False,2.028719286188062,False,False,2.0054626830273077,False,True,True
+2004-08-01,langreo_merian,49.0,Langreo-Meriñán,2004,8,Summer,False,1.7023072791939922,False,True,1.9294488910666412,False,False,True
+2004-09-01,langreo_merian,47.0,Langreo-Meriñán,2004,9,Autumn,False,1.5391012756969573,False,True,1.909744325872429,False,False,True
+2004-11-01,langreo_merian,54.0,Langreo-Meriñán,2004,11,Autumn,False,2.1103222879365795,False,False,2.241770241182844,False,True,True
+2005-01-01,langreo_merian,60.0,Langreo-Meriñán,2005,1,Winter,False,2.5999402984276845,False,True,1.887947941579931,False,False,True
+2005-03-01,langreo_merian,61.0,Langreo-Meriñán,2005,3,Spring,False,2.6815433001762017,False,False,2.4726767752342007,False,True,True
+2005-12-01,langreo_merian,59.0,Langreo-Meriñán,2005,12,Winter,False,2.518337296679167,False,False,2.0986367471360214,False,True,True
+2006-01-01,langreo_merian,59.0,Langreo-Meriñán,2006,1,Winter,False,2.518337296679167,False,True,1.8215643993302848,False,False,True
+2006-02-01,langreo_merian,63.0,Langreo-Meriñán,2006,2,Winter,True,2.8447493036732365,False,False,2.1707386392105965,False,True,True
+2006-09-01,langreo_merian,49.0,Langreo-Meriñán,2006,9,Autumn,False,1.7023072791939922,False,True,2.0903019712276403,False,True,True
+2007-01-01,langreo_merian,63.0,Langreo-Meriñán,2007,1,Winter,True,2.8447493036732365,False,True,2.0870985683288685,False,True,True
+2008-02-01,langreo_merian,66.0,Langreo-Meriñán,2008,2,Winter,True,3.089558308918789,True,False,2.385064732702276,False,True,True
+1995-03-01,langreo_sama,80.0,Langreo-Sama,1995,3,Spring,False,1.8836461921157281,False,False,1.9045839281391606,False,True,True
+1995-04-01,langreo_sama,98.0,Langreo-Sama,1995,4,Spring,False,2.6832556437019743,False,True,3.198319710873706,True,True,True
+1995-05-01,langreo_sama,74.0,Langreo-Sama,1995,5,Spring,False,1.617109708253646,False,False,2.4128148964308878,False,True,True
+1995-08-01,langreo_sama,69.0,Langreo-Sama,1995,8,Summer,False,1.394995971701911,False,True,2.275410436910111,False,False,True
+1995-09-01,langreo_sama,70.0,Langreo-Sama,1995,9,Autumn,False,1.439418719012258,False,False,2.1500247516311366,False,True,True
+1995-11-01,langreo_sama,96.0,Langreo-Sama,1995,11,Autumn,False,2.5944101490812805,False,False,2.1386616706415125,False,True,True
+1995-12-01,langreo_sama,102.0,Langreo-Sama,1995,12,Winter,True,2.860946632943362,False,False,1.588103260403634,False,False,True
+1997-01-01,langreo_sama,98.0,Langreo-Sama,1997,1,Winter,False,2.6832556437019743,False,False,1.8969783005925294,False,True,True
+1997-12-01,langreo_sama,102.0,Langreo-Sama,1997,12,Winter,True,2.860946632943362,False,False,1.588103260403634,False,False,True
+1998-02-01,langreo_sama,108.0,Langreo-Sama,1998,2,Winter,True,3.127483116805444,True,False,2.351114919730247,False,True,True
+1998-12-01,langreo_sama,107.0,Langreo-Sama,1998,12,Winter,True,3.0830603694950973,True,False,1.7463859773873849,False,True,True
+2001-12-01,langreo_sama,122.0,Langreo-Sama,2001,12,Winter,True,3.749401579150302,True,False,2.2212341283386374,False,True,True
+2002-01-01,langreo_sama,99.0,Langreo-Sama,2002,1,Winter,False,2.7276783910123212,False,False,1.933825166444628,False,True,True
+2003-03-01,langreo_sama,85.0,Langreo-Sama,2003,3,Spring,False,2.1057599286674633,False,False,2.1415105002592005,False,True,True
+2003-08-01,langreo_sama,71.0,Langreo-Sama,2003,8,Summer,False,1.483841466322605,False,True,2.391521915995236,False,False,True
+2003-03-01,mieres,58.0,Mieres-Jardines Juan XXIII,2003,3,Spring,True,3.7089378922458933,True,True,2.6407739602462645,False,True,True
+2003-04-01,mieres,41.0,Mieres-Jardines Juan XXIII,2003,4,Spring,False,1.7525886459244664,False,True,2.4070817240240854,False,True,True
+2003-08-01,mieres,42.0,Mieres-Jardines Juan XXIII,2003,8,Summer,False,1.8676680133551384,False,False,2.305012497477934,False,True,True
+2003-12-01,mieres,49.0,Mieres-Jardines Juan XXIII,2003,12,Winter,True,2.673223585369844,False,False,1.7573585198803372,False,False,True
+2005-12-01,mieres,51.0,Mieres-Jardines Juan XXIII,2005,12,Winter,True,2.9033823202311884,False,False,1.9551175349052343,False,True,True
+2006-01-01,mieres,48.0,Mieres-Jardines Juan XXIII,2006,1,Winter,True,2.5581442179391716,False,False,2.032144048770398,False,True,True
+2006-02-01,mieres,47.0,Mieres-Jardines Juan XXIII,2006,2,Winter,False,2.4430648505084993,False,True,2.381703042940918,False,True,True
+2024-06-01,mieres,12.0,Mieres-Jardines Juan XXIII,2024,6,Summer,False,-1.5847130095650273,False,False,-1.8164177264044874,False,True,True
+2025-03-01,mieres,7.0,Mieres-Jardines Juan XXIII,2025,3,Spring,False,-2.160109846718388,False,False,-1.8681457710039078,False,True,True
+2025-04-01,mieres,9.0,Mieres-Jardines Juan XXIII,2025,4,Spring,False,-1.9299511118570438,False,True,-2.2848948344797155,False,True,True
+1995-11-01,oviedo_deportes,104.0,Oviedo-Palacio de los Deportes,1995,11,Autumn,False,2.244501607936387,False,False,2.323239690653181,False,True,True
+1995-12-01,oviedo_deportes,116.0,Oviedo-Palacio de los Deportes,1995,12,Winter,False,2.694473290673038,False,False,2.1264530484262494,False,True,True
+1996-06-01,oviedo_deportes,95.0,Oviedo-Palacio de los Deportes,1996,6,Summer,False,1.9070228458838994,False,False,2.062297400630555,False,True,True
+1997-01-01,oviedo_deportes,111.0,Oviedo-Palacio de los Deportes,1997,1,Winter,False,2.5069850895327668,False,False,2.037791160309305,False,True,True
+1997-02-01,oviedo_deportes,110.0,Oviedo-Palacio de los Deportes,1997,2,Winter,False,2.4694874493047125,False,False,1.9319146568914687,False,True,True
+1997-03-01,oviedo_deportes,120.0,Oviedo-Palacio de los Deportes,1997,3,Spring,False,2.844463851585255,False,False,2.5079602105768553,False,True,True
+1997-08-01,oviedo_deportes,90.0,Oviedo-Palacio de los Deportes,1997,8,Summer,False,1.7195346447436284,False,False,2.06117604691286,False,True,True
+1997-09-01,oviedo_deportes,98.0,Oviedo-Palacio de los Deportes,1997,9,Autumn,False,2.019515766568062,False,False,2.347914144441755,False,True,True
+1998-02-01,oviedo_deportes,130.0,Oviedo-Palacio de los Deportes,1998,2,Winter,False,3.219440253865797,True,False,2.5804187647814043,False,True,True
+1998-03-01,oviedo_deportes,101.0,Oviedo-Palacio de los Deportes,1998,3,Spring,False,2.132008687252225,False,False,1.858646556058276,False,True,True
+1998-05-01,oviedo_deportes,96.0,Oviedo-Palacio de los Deportes,1998,5,Spring,False,1.9445204861119536,False,False,2.0519261345082564,False,True,True
+1998-12-01,oviedo_deportes,117.0,Oviedo-Palacio de los Deportes,1998,12,Winter,False,2.731970930901092,False,False,2.1595925764536714,False,True,True
+2000-09-01,oviedo_purificacion,90.0,Oviedo-Purificación Tomás,2000,9,Autumn,True,3.9742064557709154,True,True,3.0058210923888464,True,True,True
+2000-10-01,oviedo_purificacion,64.0,Oviedo-Purificación Tomás,2000,10,Autumn,True,2.33841372409288,False,True,2.574669142544934,False,False,True
+2000-11-01,oviedo_purificacion,50.0,Oviedo-Purificación Tomás,2000,11,Autumn,True,1.4576022531893222,False,True,1.9581634914442823,False,False,True
+2000-12-01,oviedo_purificacion,53.0,Oviedo-Purificación Tomás,2000,12,Winter,True,1.6463475683829416,False,True,1.880329946117459,False,False,True
+2001-02-01,oviedo_purificacion,75.0,Oviedo-Purificación Tomás,2001,2,Winter,True,3.030479879802818,True,True,2.7742997523701165,False,True,True
+2001-03-01,oviedo_purificacion,54.0,Oviedo-Purificación Tomás,2001,3,Spring,True,1.7092626734474814,False,False,1.2422600678119062,False,False,True
+2001-04-01,oviedo_purificacion,58.0,Oviedo-Purificación Tomás,2001,4,Spring,True,1.9609230937056408,False,True,2.0751718167807387,False,False,True
+2001-05-01,oviedo_purificacion,64.0,Oviedo-Purificación Tomás,2001,5,Spring,True,2.33841372409288,False,True,2.793984962406015,False,False,True
+2001-06-01,oviedo_purificacion,71.0,Oviedo-Purificación Tomás,2001,6,Summer,True,2.7788194595446587,False,True,2.313579028470555,False,True,True
+2001-07-01,oviedo_purificacion,60.0,Oviedo-Purificación Tomás,2001,7,Summer,True,2.086753303834721,False,True,2.250659309638838,False,False,True
+2001-08-01,oviedo_purificacion,59.0,Oviedo-Purificación Tomás,2001,8,Summer,True,2.023838198770181,False,True,1.8869037940062157,False,False,True
+2001-09-01,oviedo_purificacion,60.0,Oviedo-Purificación Tomás,2001,9,Autumn,True,2.086753303834721,False,True,1.4998987014124705,False,False,True
+2001-10-01,oviedo_purificacion,63.0,Oviedo-Purificación Tomás,2001,10,Autumn,True,2.27549861902834,False,True,2.506914691425331,False,False,True
+2001-11-01,oviedo_purificacion,56.0,Oviedo-Purificación Tomás,2001,11,Autumn,True,1.8350928835765612,False,True,2.3896232437964118,False,False,True
+2001-12-01,oviedo_purificacion,77.0,Oviedo-Purificación Tomás,2001,12,Winter,True,3.1563100899318974,True,True,3.45950341365083,True,True,True
+2002-01-01,oviedo_purificacion,76.0,Oviedo-Purificación Tomás,2002,1,Winter,True,3.093394984867358,True,True,3.930759755624037,True,True,True
+2002-02-01,oviedo_purificacion,59.0,Oviedo-Purificación Tomás,2002,2,Winter,True,2.023838198770181,False,True,1.8413096982181612,False,False,True
+2002-03-01,oviedo_purificacion,76.0,Oviedo-Purificación Tomás,2002,3,Spring,True,3.093394984867358,True,True,2.392054175883768,False,True,True
+2002-04-01,oviedo_purificacion,75.0,Oviedo-Purificación Tomás,2002,4,Spring,True,3.030479879802818,True,True,3.186960838619631,True,True,True
+2002-05-01,oviedo_purificacion,47.0,Oviedo-Purificación Tomás,2002,5,Spring,False,1.2688569379957026,False,True,1.5157894736842106,False,False,True
+2002-06-01,oviedo_purificacion,70.0,Oviedo-Purificación Tomás,2002,6,Summer,True,2.7159043544801187,False,True,2.2562998921359774,False,True,True
+2002-07-01,oviedo_purificacion,67.0,Oviedo-Purificación Tomás,2002,7,Summer,True,2.5271590392864995,False,True,2.7365667762512564,False,False,True
+2002-08-01,oviedo_purificacion,56.0,Oviedo-Purificación Tomás,2002,8,Summer,True,1.8350928835765612,False,True,1.704300201037872,False,False,True
+2002-09-01,oviedo_purificacion,70.0,Oviedo-Purificación Tomás,2002,9,Autumn,True,2.7159043544801187,False,True,2.001872831737929,False,False,True
+2002-10-01,oviedo_purificacion,59.0,Oviedo-Purificación Tomás,2002,10,Autumn,True,2.023838198770181,False,True,2.2358968869469167,False,False,True
+2002-11-01,oviedo_purificacion,44.0,Oviedo-Purificación Tomás,2002,11,Autumn,False,1.0801116228020833,False,True,1.5267037390921523,False,False,True
+2002-12-01,oviedo_purificacion,43.0,Oviedo-Purificación Tomás,2002,12,Winter,False,1.0171965177375435,False,True,1.2223410013118878,False,False,True
+2003-02-01,oviedo_purificacion,63.0,Oviedo-Purificación Tomás,2003,2,Winter,True,2.27549861902834,False,True,2.07455721175615,False,False,True
+2003-03-01,oviedo_purificacion,90.0,Oviedo-Purificación Tomás,2003,3,Spring,True,3.9742064557709154,True,True,3.1237413355658616,True,True,True
+2003-04-01,oviedo_purificacion,50.0,Oviedo-Purificación Tomás,2003,4,Spring,True,1.4576022531893222,False,True,1.551976982974201,False,False,True
+2003-05-01,oviedo_purificacion,46.0,Oviedo-Purificación Tomás,2003,5,Spring,False,1.2059418329311629,False,True,1.4406015037593987,False,False,True
+2003-06-01,oviedo_purificacion,55.0,Oviedo-Purificación Tomás,2003,6,Summer,True,1.7721777785120212,False,False,1.3971128471173104,False,False,True
+2003-08-01,oviedo_purificacion,79.0,Oviedo-Purificación Tomás,2003,8,Summer,True,3.282140300060977,True,True,3.1042610804618387,True,True,True
+2003-09-01,oviedo_purificacion,59.0,Oviedo-Purificación Tomás,2003,9,Autumn,True,2.023838198770181,False,True,1.4497012883799245,False,False,True
+2003-11-01,oviedo_purificacion,57.0,Oviedo-Purificación Tomás,2003,11,Autumn,True,1.898007988641101,False,True,2.461533202521767,False,False,True
+2003-12-01,oviedo_purificacion,46.0,Oviedo-Purificación Tomás,2003,12,Winter,False,1.2059418329311629,False,True,1.4197376847535592,False,False,True
+2004-02-01,oviedo_purificacion,61.0,Oviedo-Purificación Tomás,2004,2,Winter,True,2.1496684088992604,False,True,1.9579334549871557,False,False,True
+2004-03-01,oviedo_purificacion,49.0,Oviedo-Purificación Tomás,2004,3,Spring,True,1.3946871481247824,False,False,0.9809432250683013,False,False,True
+2004-05-01,oviedo_purificacion,59.0,Oviedo-Purificación Tomás,2004,5,Spring,True,2.023838198770181,False,True,2.4180451127819547,False,False,True
+2004-06-01,oviedo_purificacion,60.0,Oviedo-Purificación Tomás,2004,6,Summer,True,2.086753303834721,False,True,1.6835085287901992,False,False,True
+2004-08-01,oviedo_purificacion,44.0,Oviedo-Purificación Tomás,2004,8,Summer,False,1.0801116228020833,False,True,0.9738858291644984,False,False,True
+2006-07-01,oviedo_purificacion,48.0,Oviedo-Purificación Tomás,2006,7,Summer,True,1.3317720430602424,False,False,1.417675081160407,False,False,True
+1995-05-01,oviedo_toros,89.0,Oviedo-Plaza de Toros,1995,5,Spring,False,2.8397267747938906,False,False,2.6189124688557763,False,True,True
+1995-06-01,oviedo_toros,78.0,Oviedo-Plaza de Toros,1995,6,Summer,False,2.268402621076569,False,False,2.0872730583302883,False,True,True
+1995-07-01,oviedo_toros,89.0,Oviedo-Plaza de Toros,1995,7,Summer,False,2.8397267747938906,False,True,3.009510088418426,True,True,True
+1995-08-01,oviedo_toros,82.0,Oviedo-Plaza de Toros,1995,8,Summer,False,2.4761568587919585,False,True,2.4231145875005633,False,True,True
+1995-09-01,oviedo_toros,73.0,Oviedo-Plaza de Toros,1995,9,Autumn,False,2.008709823932332,False,True,1.984765869525491,False,False,True
+1995-10-01,oviedo_toros,85.0,Oviedo-Plaza de Toros,1995,10,Autumn,False,2.631972537078501,False,True,2.878636402130084,False,True,True
+1995-11-01,oviedo_toros,73.0,Oviedo-Plaza de Toros,1995,11,Autumn,False,2.008709823932332,False,False,2.4705698051570915,False,True,True
+1996-07-01,oviedo_toros,64.0,Oviedo-Plaza de Toros,1996,7,Summer,False,1.5412627890727053,False,True,1.6481514838865685,False,False,True
+1996-09-01,oviedo_toros,68.0,Oviedo-Plaza de Toros,1996,9,Autumn,False,1.749017026788095,False,True,1.7321889321064015,False,False,True
+1996-10-01,oviedo_toros,71.0,Oviedo-Plaza de Toros,1996,10,Autumn,False,1.9048327050746372,False,True,2.1140536612950434,False,False,True
+1996-12-01,oviedo_toros,71.0,Oviedo-Plaza de Toros,1996,12,Winter,False,1.9048327050746372,False,False,2.257110575082255,False,True,True
+1997-01-01,oviedo_toros,76.0,Oviedo-Plaza de Toros,1997,1,Winter,False,2.1645255022188743,False,False,2.2330918275835026,False,True,True
+1997-02-01,oviedo_toros,82.0,Oviedo-Plaza de Toros,1997,2,Winter,False,2.4761568587919585,False,False,2.1552824366285956,False,True,True
+1997-03-01,oviedo_toros,97.0,Oviedo-Plaza de Toros,1997,3,Spring,True,3.2552352502246698,True,False,2.636874698827442,False,True,True
+1997-07-01,oviedo_toros,61.0,Oviedo-Plaza de Toros,1997,7,Summer,False,1.3854471107861632,False,True,1.4847884513427456,False,False,True
+1997-09-01,oviedo_toros,83.0,Oviedo-Plaza de Toros,1997,9,Autumn,False,2.528095418220806,False,True,2.4899197443636703,False,True,True
+1998-02-01,oviedo_toros,84.0,Oviedo-Plaza de Toros,1998,2,Winter,False,2.5800339776496535,False,False,2.249386317664492,False,True,True
+2000-07-01,oviedo_toros,60.0,Oviedo-Plaza de Toros,2000,7,Summer,False,1.3335085513573157,False,True,1.4303341071614715,False,False,True
+2000-09-01,oviedo_toros,76.0,Oviedo-Plaza de Toros,2000,9,Autumn,False,2.1645255022188743,False,True,2.136312031976945,False,False,True
+2001-07-01,oviedo_toros,58.0,Oviedo-Plaza de Toros,2001,7,Summer,False,1.229631432499621,False,True,1.3214254187989227,False,False,True
+1996-10-01,oviedo_trubia,66.0,Oviedo-Trubia,1996,10,Autumn,False,2.6067254391753245,False,True,3.147505521340164,True,True,True
+1996-11-01,oviedo_trubia,59.0,Oviedo-Trubia,1996,11,Autumn,False,2.1079250037871815,False,True,2.9093390216315624,False,True,True
+1997-01-01,oviedo_trubia,95.0,Oviedo-Trubia,1997,1,Winter,True,4.673184385783346,True,True,3.9539332045773787,True,True,True
+1997-02-01,oviedo_trubia,82.0,Oviedo-Trubia,1997,2,Winter,True,3.7468407200625093,True,True,2.968023953818752,False,True,True
+1997-03-01,oviedo_trubia,103.0,Oviedo-Trubia,1997,3,Spring,True,5.243242026226938,True,True,3.5113337636202577,True,True,True
+1997-04-01,oviedo_trubia,83.0,Oviedo-Trubia,1997,4,Spring,True,3.818097925117958,True,True,3.7376163706944356,True,True,True
+1997-08-01,oviedo_trubia,57.0,Oviedo-Trubia,1997,8,Summer,False,1.9654105936762833,False,True,2.2863300857587294,False,False,True
+1997-09-01,oviedo_trubia,67.0,Oviedo-Trubia,1997,9,Autumn,True,2.6779826442307737,False,True,2.9168169296086655,False,True,True
+1997-12-01,oviedo_trubia,58.0,Oviedo-Trubia,1997,12,Winter,False,2.0366677987317323,False,False,2.5150492929470447,False,True,True
+1998-01-01,oviedo_trubia,54.0,Oviedo-Trubia,1998,1,Winter,False,1.7516389785099364,False,True,1.4209447453949955,False,False,True
+1998-02-01,oviedo_trubia,80.0,Oviedo-Trubia,1998,2,Winter,True,3.604326309951611,True,True,2.8478945823452784,False,True,True
+1998-03-01,oviedo_trubia,73.0,Oviedo-Trubia,1998,3,Spring,True,3.105525874563468,True,True,1.9846669098723198,False,True,True
+1998-05-01,oviedo_trubia,64.0,Oviedo-Trubia,1998,5,Spring,False,2.4642110290644266,False,True,2.6824907699616416,False,True,True
+1999-01-01,oviedo_trubia,58.0,Oviedo-Trubia,1999,1,Winter,False,2.0366677987317323,False,True,1.6680655706810816,False,False,True
+2003-08-01,oviedo_trubia,54.0,Oviedo-Trubia,2003,8,Summer,False,1.7516389785099364,False,True,2.061317961934058,False,False,True
+1996-06-01,san_martin,79.0,San Martín del Rey Aurelio-Blimea,1996,6,Summer,False,2.542423028167817,False,False,2.3683159275367185,False,True,True
+1996-07-01,san_martin,77.0,San Martín del Rey Aurelio-Blimea,1996,7,Summer,False,2.43445454654326,False,True,2.8145853354511554,False,True,True
+1996-09-01,san_martin,74.0,San Martín del Rey Aurelio-Blimea,1996,9,Autumn,False,2.2725018241064254,False,False,2.657835139563661,False,True,True
+1996-12-01,san_martin,79.0,San Martín del Rey Aurelio-Blimea,1996,12,Winter,False,2.542423028167817,False,False,2.0342294854240177,False,True,True
+1997-01-01,san_martin,89.0,San Martín del Rey Aurelio-Blimea,1997,1,Winter,True,3.0822654362905992,True,False,2.554959146805992,False,True,True
+1997-02-01,san_martin,89.0,San Martín del Rey Aurelio-Blimea,1997,2,Winter,True,3.0822654362905992,True,False,2.543883334940794,False,True,True
+1997-03-01,san_martin,96.0,San Martín del Rey Aurelio-Blimea,1997,3,Spring,True,3.4601551219765465,True,True,2.5519173201121266,False,True,True
+1998-02-01,san_martin,80.0,San Martín del Rey Aurelio-Blimea,1998,2,Winter,False,2.5964072689800948,False,False,2.1099929366881,False,True,True
+2001-06-01,san_martin,75.0,San Martín del Rey Aurelio-Blimea,2001,6,Summer,False,2.326486064918704,False,False,2.1616006170820463,False,True,True
+2001-12-01,san_martin,80.0,San Martín del Rey Aurelio-Blimea,2001,12,Winter,False,2.5964072689800948,False,False,2.082282150434034,False,True,True
+2003-08-01,san_martin,66.0,San Martín del Rey Aurelio-Blimea,2003,8,Summer,False,1.8406278976081998,False,True,2.3459119703053126,False,True,True
+1995-12-01,siero,102.0,Siero-Lugones Instituto,1995,12,Winter,False,2.5091676872034063,False,False,1.8863648622800793,False,True,True
+1996-06-01,siero,91.0,Siero-Lugones Instituto,1996,6,Summer,False,2.0471182435487902,False,False,2.3107571188239677,False,True,True
+1996-09-01,siero,84.0,Siero-Lugones Instituto,1996,9,Autumn,False,1.7530867794049434,False,False,2.023562448288917,False,True,True
+1997-01-01,siero,114.0,Siero-Lugones Instituto,1997,1,Winter,True,3.0132216257357154,True,False,2.4496770703651034,False,True,True
+1997-02-01,siero,118.0,Siero-Lugones Instituto,1997,2,Winter,True,3.1812396052464846,True,True,2.4193529304595875,False,True,True
+1997-03-01,siero,134.0,Siero-Lugones Instituto,1997,3,Spring,True,3.853311523289563,True,True,3.2853201324831462,True,True,True
+1997-04-01,siero,99.0,Siero-Lugones Instituto,1997,4,Spring,False,2.383154202570329,False,True,2.663801784721448,False,True,True
+1997-08-01,siero,86.0,Siero-Lugones Instituto,1997,8,Summer,False,1.8370957691603282,False,False,2.1472119612700236,False,True,True
+1997-09-01,siero,95.0,Siero-Lugones Instituto,1997,9,Autumn,False,2.2151362230595595,False,False,2.5174793180635793,False,True,True
+1998-02-01,siero,126.0,Siero-Lugones Instituto,1998,2,Winter,True,3.5172755642680236,True,True,2.6990729895523513,False,True,True
+1998-03-01,siero,96.0,Siero-Lugones Instituto,1998,3,Spring,False,2.257140717937252,False,False,1.8810213131990117,False,True,True

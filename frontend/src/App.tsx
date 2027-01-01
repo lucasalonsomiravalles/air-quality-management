@@ -6,11 +6,9 @@ import {
   ArrowUpRight,
   ChevronDown,
   CircleHelp,
-  Gauge,
   LoaderCircle,
   Map,
   MapPin,
-  Sparkles,
   Wind,
 } from 'lucide-react'
 import './App.css'
@@ -33,6 +31,13 @@ const DEFAULT_STATION = 'gijon_argentina'
 
 const number = formatNumber
 const month = formatMonth
+
+const modelLabel = (model: string) => {
+  if (model === 'naive_estacional') return 'Seasonal baseline'
+  if (model === 'random_forest') return 'Random Forest'
+  if (model === 'hist_gradient_boosting') return 'HistGradientBoosting'
+  return model
+}
 
 const percent = (value: number | null | undefined) =>
   value == null || !Number.isFinite(value) ? '—' : `${number(value)}%`
@@ -311,7 +316,7 @@ function App() {
                   <article className="forecast-card" key={horizon}>
                     <div className="forecast-card-head">
                       <span className="forecast-horizon">+{horizon} <small>{horizon === 1 ? 'MONTH' : 'MONTHS'}</small></span>
-                      {forecast && <span className="model-tag">{forecast.selected_model === 'naive_estacional' ? 'Baseline' : forecast.selected_model === 'linear_regression' ? 'Linear regression' : 'Random Forest'}</span>}
+                      {forecast && <span className="model-tag">{modelLabel(forecast.selected_model)}</span>}
                     </div>
                     <div className="forecast-value">{number(forecast?.predicted_pm10)} <small>µg/m³</small></div>
                     <div className="forecast-target">Target · {forecast?.target_date ? month(forecast.target_date) : '—'}</div>

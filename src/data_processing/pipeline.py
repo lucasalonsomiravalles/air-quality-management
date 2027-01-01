@@ -2,9 +2,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from sklearn.ensemble import RandomForestRegressor
+from sklearn.ensemble import HistGradientBoostingRegressor, RandomForestRegressor
 from sklearn.ensemble import IsolationForest
-from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from scipy.stats import kendalltau, linregress, spearmanr, theilslopes
 
@@ -123,8 +122,9 @@ def quality_report(long: pd.DataFrame) -> pd.DataFrame:
 
 MODEL_VERSION = "astur-air-1.0.0"
 HORIZONS = (1, 3, 6)
-MODEL_NAMES = ("linear_regression", "random_forest")
+MODEL_NAMES = ("random_forest", "hist_gradient_boosting")
 MIN_FORECAST_COMPLETE_ROWS = 60
+VALIDATION_ORIGINS = 12
 
 
 def make_supervised_frame(series: pd.Series, horizon: int) -> pd.DataFrame:
@@ -140,6 +140,25 @@ def make_supervised_frame(series: pd.Series, horizon: int) -> pd.DataFrame:
     features["target_year"] = features["target_date"].dt.year
     features["seasonal_naive"] = series.shift(12 - horizon)
     return features
+
+
+def build_model(model_name: str):
+    if model_name == "random_forest":
+        return RandomForestRegressor(
+            n_estimators=100,
+            min_samples_leaf=2,
+            random_state=42,
+            n_jobs=-1,
+        )
+    if model_name == "hist_gradient_boosting":
+        return HistGradientBoostingRegressor(
+            max_iter=80,
+            learning_rate=0.1,
+            max_leaf_nodes=15,
+            l2_regularization=0.1,
+            random_state=42,
+        )
+    raise ValueError(f"Unsupported model: {model_name}")
 
 
 def walk_forward_training_rows(frame: pd.DataFrame, origin: pd.Timestamp) -> pd.DataFrame:
@@ -171,15 +190,12 @@ def build_forecasts(
                 column for column in frame.columns
                 if column not in {"target", "target_date", "seasonal_naive"}
             ]
-            complete = frame.dropna(subset=feature_columns + ["target", "target_date", "seasonal_naive"])
-            if len(complete) < MIN_FORECAST_COMPLETE_ROWS:
+            eligible = frame.dropna(subset=["target", "target_date", "seasonal_naive"])
+            if len(eligible) < MIN_FORECAST_COMPLETE_ROWS:
                 continue
-            test_origins = complete.index[-min(24, len(complete) // 3):]
+            test_origins = eligible.index[-min(VALIDATION_ORIGINS, len(eligible) // 3):]
             for origin in test_origins:
-                train = walk_forward_training_rows(complete, origin)
-                if len(train) < 48:
-                    continue
-                test = complete.loc[origin]
+                test = eligible.loc[origin]
                 common = {
                     "station_id": station_id,
                     "station": station_name,
@@ -194,10 +210,18 @@ def build_forecasts(
                     "predicted_pm10": test["seasonal_naive"],
                 })
                 for model_name in MODEL_NAMES:
-                    model = (
-                        LinearRegression() if model_name == "linear_regression"
-                        else RandomForestRegressor(n_estimators=80, random_state=42, n_jobs=-1)
-                    )
+                    train = eligible.loc[
+                        (eligible.index < origin)
+                        & (eligible["target_date"] <= origin)
+                    ]
+                    if model_name == "random_forest":
+                        train = train.dropna(subset=feature_columns)
+                        test_features = test[feature_columns].dropna()
+                        if len(test_features) != len(feature_columns):
+                            continue
+                    if len(train) < 48:
+                        continue
+                    model = build_model(model_name)
                     model.fit(train[feature_columns], train["target"])
                     predicted = float(model.predict(test[feature_columns].to_frame().T)[0])
                     prediction_rows.append({
@@ -213,22 +237,26 @@ def build_forecasts(
                 continue
             forecast_origin = forecast_origins[-1]
             last_features = frame.loc[forecast_origin]
-            final_train = complete.loc[
-                (complete["target_date"] <= forecast_origin)
+            final_train = eligible.loc[
+                (eligible["target_date"] <= forecast_origin)
             ]
             forecast_models = {
                 "naive_estacional": float(last_features["seasonal_naive"]),
             }
             if len(final_train) >= 48:
                 for model_name in MODEL_NAMES:
-                    model = (
-                        LinearRegression() if model_name == "linear_regression"
-                        else RandomForestRegressor(n_estimators=80, random_state=42, n_jobs=-1)
-                    )
-                    model.fit(final_train[feature_columns], final_train["target"])
-                    forecast_models[model_name] = float(
-                        model.predict(last_features[feature_columns].to_frame().T)[0]
-                    )
+                    model_train = final_train
+                    if model_name == "random_forest":
+                        model_train = model_train.dropna(subset=feature_columns)
+                        if last_features[feature_columns].isna().any():
+                            continue
+                    if len(model_train) < 48:
+                        continue
+                    model = build_model(model_name)
+                    model.fit(model_train[feature_columns], model_train["target"])
+                    forecast_models[model_name] = float(model.predict(
+                        last_features[feature_columns].to_frame().T
+                    )[0])
 
             station_backtest = pd.DataFrame(
                 [row for row in prediction_rows if row["station_id"] == station_id

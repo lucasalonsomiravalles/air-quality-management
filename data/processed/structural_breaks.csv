@@ -1,67 +1,67 @@
 station_id,station,break_date,segment_start,segment_end,observations_before_break,observations_after_break,algorithm
-aviles_guitarra,Avilés Guitarra,2002-05-01,2000-04-01,2026-11-01,25,295,penalized_mean_shift_dynamic_programming
-aviles_guitarra,Avilés Guitarra,2008-03-01,2000-04-01,2026-11-01,95,225,penalized_mean_shift_dynamic_programming
-aviles_guitarra,Avilés Guitarra,2011-05-01,2000-04-01,2026-11-01,133,187,penalized_mean_shift_dynamic_programming
-aviles_guitarra,Avilés Guitarra,2024-03-01,2000-04-01,2026-11-01,287,33,penalized_mean_shift_dynamic_programming
-aviles_llano,Avilés Llano,2003-07-01,2001-07-01,2015-01-01,24,139,penalized_mean_shift_dynamic_programming
-aviles_llano,Avilés Llano,2007-12-01,2001-07-01,2015-01-01,77,86,penalized_mean_shift_dynamic_programming
-aviles_llano,Avilés Llano,2010-05-01,2001-07-01,2015-01-01,106,57,penalized_mean_shift_dynamic_programming
-aviles_llano,Avilés Llano,2017-09-01,2015-08-01,2026-11-01,25,111,penalized_mean_shift_dynamic_programming
-aviles_llano,Avilés Llano,2020-04-01,2015-08-01,2026-11-01,56,80,penalized_mean_shift_dynamic_programming
-aviles_llaranes,Avilés Llaranes,2007-05-01,2000-10-01,2026-11-01,79,235,penalized_mean_shift_dynamic_programming
-aviles_llaranes,Avilés Llaranes,2010-05-01,2000-10-01,2026-11-01,115,199,penalized_mean_shift_dynamic_programming
-aviles_llaranes,Avilés Llaranes,2016-01-01,2000-10-01,2026-11-01,183,131,penalized_mean_shift_dynamic_programming
-cangas,Cangas,2006-08-01,2002-08-01,2022-02-01,48,187,penalized_mean_shift_dynamic_programming
-cangas,Cangas,2016-01-01,2002-08-01,2022-02-01,161,74,penalized_mean_shift_dynamic_programming
-cangas,Cangas,2024-12-01,2022-04-01,2026-11-01,32,24,penalized_mean_shift_dynamic_programming
-castrillon,Castrillón,2017-11-01,2015-01-01,2022-02-01,34,52,penalized_mean_shift_dynamic_programming
-castrillon,Castrillón,2020-02-01,2015-01-01,2022-02-01,61,25,penalized_mean_shift_dynamic_programming
-gijon_argentina,Gijón Argentina,1997-05-01,1995-01-01,1999-05-01,28,25,penalized_mean_shift_dynamic_programming
-gijon_argentina,Gijón Argentina,2003-04-01,2001-03-01,2008-11-01,25,68,penalized_mean_shift_dynamic_programming
-gijon_argentina,Gijón Argentina,2005-05-01,2001-03-01,2008-11-01,50,43,penalized_mean_shift_dynamic_programming
-gijon_argentina,Gijón Argentina,2014-12-01,2009-01-01,2026-11-01,71,144,penalized_mean_shift_dynamic_programming
-gijon_argentina,Gijón Argentina,2020-11-01,2009-01-01,2026-11-01,142,73,penalized_mean_shift_dynamic_programming
-gijon_argentina,Gijón Argentina,2023-04-01,2009-01-01,2026-11-01,171,44,penalized_mean_shift_dynamic_programming
-gijon_barbara,Gijón Bárbara,2018-02-01,2015-11-01,2021-12-01,27,47,penalized_mean_shift_dynamic_programming
-gijon_castilla,Gijón Castilla,2003-12-01,2001-03-01,2008-10-01,33,59,penalized_mean_shift_dynamic_programming
-gijon_castilla,Gijón Castilla,2006-11-01,2001-03-01,2008-10-01,68,24,penalized_mean_shift_dynamic_programming
-gijon_castilla,Gijón Castilla,2024-03-01,2015-11-01,2026-11-01,100,33,penalized_mean_shift_dynamic_programming
-gijon_constitucion,Gijón Constitución,1997-06-01,1995-01-01,1999-12-01,29,31,penalized_mean_shift_dynamic_programming
-gijon_constitucion,Gijón Constitución,2004-04-01,2000-02-01,2016-02-01,50,143,penalized_mean_shift_dynamic_programming
-gijon_constitucion,Gijón Constitución,2008-05-01,2000-02-01,2016-02-01,99,94,penalized_mean_shift_dynamic_programming
-gijon_constitucion,Gijón Constitución,2020-11-01,2016-04-01,2026-11-01,55,73,penalized_mean_shift_dynamic_programming
-gijon_constitucion,Gijón Constitución,2024-03-01,2016-04-01,2026-11-01,95,33,penalized_mean_shift_dynamic_programming
-gijon_montevil,Gijón Montevil,2012-04-01,2010-01-01,2022-02-01,27,119,penalized_mean_shift_dynamic_programming
-gijon_montevil,Gijón Montevil,2024-04-01,2022-04-01,2026-11-01,24,32,penalized_mean_shift_dynamic_programming
-langreo_merian,Langreo Merián,2009-04-01,2007-01-01,2026-11-01,27,212,penalized_mean_shift_dynamic_programming
-langreo_merian,Langreo Merián,2014-04-01,2007-01-01,2026-11-01,87,152,penalized_mean_shift_dynamic_programming
-langreo_merian,Langreo Merián,2017-03-01,2007-01-01,2026-11-01,122,117,penalized_mean_shift_dynamic_programming
-langreo_merian,Langreo Merián,2022-04-01,2007-01-01,2026-11-01,183,56,penalized_mean_shift_dynamic_programming
-langreo_sama,Langreo Sama,2004-03-01,2000-05-01,2007-05-01,46,39,penalized_mean_shift_dynamic_programming
-langreo_sama,Langreo Sama,2012-04-01,2009-03-01,2026-11-01,37,176,penalized_mean_shift_dynamic_programming
-langreo_sama,Langreo Sama,2020-04-01,2009-03-01,2026-11-01,133,80,penalized_mean_shift_dynamic_programming
-mieres,Mieres,2007-03-01,2005-03-01,2020-11-01,24,165,penalized_mean_shift_dynamic_programming
-mieres,Mieres,2011-07-01,2005-03-01,2020-11-01,76,113,penalized_mean_shift_dynamic_programming
-mieres,Mieres,2014-01-01,2005-03-01,2020-11-01,106,83,penalized_mean_shift_dynamic_programming
-mieres,Mieres,2024-04-01,2022-04-01,2026-11-01,24,32,penalized_mean_shift_dynamic_programming
-oviedo_deportes,Oviedo Deportes,2003-04-01,2000-04-01,2020-07-01,36,208,penalized_mean_shift_dynamic_programming
-oviedo_deportes,Oviedo Deportes,2005-04-01,2000-04-01,2020-07-01,60,184,penalized_mean_shift_dynamic_programming
-oviedo_deportes,Oviedo Deportes,2012-04-01,2000-04-01,2020-07-01,144,100,penalized_mean_shift_dynamic_programming
-oviedo_deportes,Oviedo Deportes,2024-12-01,2020-09-01,2026-11-01,51,24,penalized_mean_shift_dynamic_programming
-oviedo_purificacion,Oviedo Purificación,2004-09-01,2000-07-01,2022-02-01,50,210,penalized_mean_shift_dynamic_programming
-oviedo_purificacion,Oviedo Purificación,2007-05-01,2000-07-01,2022-02-01,82,178,penalized_mean_shift_dynamic_programming
-oviedo_toros,Oviedo Toros,1997-05-01,1995-01-01,1999-06-01,28,26,penalized_mean_shift_dynamic_programming
-oviedo_toros,Oviedo Toros,2003-09-01,2000-04-01,2022-05-01,41,225,penalized_mean_shift_dynamic_programming
-oviedo_toros,Oviedo Toros,2005-09-01,2000-04-01,2022-05-01,65,201,penalized_mean_shift_dynamic_programming
-oviedo_toros,Oviedo Toros,2013-08-01,2000-04-01,2022-05-01,160,106,penalized_mean_shift_dynamic_programming
-oviedo_toros,Oviedo Toros,2024-12-01,2022-08-01,2026-11-01,28,24,penalized_mean_shift_dynamic_programming
-oviedo_trubia,Oviedo Trubia,2005-08-01,2000-04-01,2016-05-01,64,130,penalized_mean_shift_dynamic_programming
-oviedo_trubia,Oviedo Trubia,2008-03-01,2000-04-01,2016-05-01,95,99,penalized_mean_shift_dynamic_programming
-oviedo_trubia,Oviedo Trubia,2020-01-01,2016-07-01,2022-02-01,42,26,penalized_mean_shift_dynamic_programming
-oviedo_trubia,Oviedo Trubia,2024-04-01,2022-04-01,2026-11-01,24,32,penalized_mean_shift_dynamic_programming
-san_martin,San Martín,2008-03-01,2005-08-01,2018-11-01,31,129,penalized_mean_shift_dynamic_programming
-san_martin,San Martín,2014-07-01,2005-08-01,2018-11-01,107,53,penalized_mean_shift_dynamic_programming
-siero,Siero,2002-05-01,2000-04-01,2010-06-01,25,98,penalized_mean_shift_dynamic_programming
-siero,Siero,2006-07-01,2000-04-01,2010-06-01,75,48,penalized_mean_shift_dynamic_programming
-siero,Siero,2008-07-01,2000-04-01,2010-06-01,99,24,penalized_mean_shift_dynamic_programming
-siero,Siero,2013-03-01,2010-08-01,2017-10-01,31,56,penalized_mean_shift_dynamic_programming
+aviles_guitarra,Avilés-Plaza de la Guitarra,2002-05-01,2000-04-01,2026-11-01,25,295,penalized_mean_shift_dynamic_programming
+aviles_guitarra,Avilés-Plaza de la Guitarra,2008-03-01,2000-04-01,2026-11-01,95,225,penalized_mean_shift_dynamic_programming
+aviles_guitarra,Avilés-Plaza de la Guitarra,2011-05-01,2000-04-01,2026-11-01,133,187,penalized_mean_shift_dynamic_programming
+aviles_guitarra,Avilés-Plaza de la Guitarra,2024-03-01,2000-04-01,2026-11-01,287,33,penalized_mean_shift_dynamic_programming
+aviles_llano,Avilés-Llano Ponte,2003-07-01,2001-07-01,2015-01-01,24,139,penalized_mean_shift_dynamic_programming
+aviles_llano,Avilés-Llano Ponte,2007-12-01,2001-07-01,2015-01-01,77,86,penalized_mean_shift_dynamic_programming
+aviles_llano,Avilés-Llano Ponte,2010-05-01,2001-07-01,2015-01-01,106,57,penalized_mean_shift_dynamic_programming
+aviles_llano,Avilés-Llano Ponte,2017-09-01,2015-08-01,2026-11-01,25,111,penalized_mean_shift_dynamic_programming
+aviles_llano,Avilés-Llano Ponte,2020-04-01,2015-08-01,2026-11-01,56,80,penalized_mean_shift_dynamic_programming
+aviles_llaranes,Avilés-Llaranes,2007-05-01,2000-10-01,2026-11-01,79,235,penalized_mean_shift_dynamic_programming
+aviles_llaranes,Avilés-Llaranes,2010-05-01,2000-10-01,2026-11-01,115,199,penalized_mean_shift_dynamic_programming
+aviles_llaranes,Avilés-Llaranes,2016-01-01,2000-10-01,2026-11-01,183,131,penalized_mean_shift_dynamic_programming
+cangas,Cangas del Narcea,2006-08-01,2002-08-01,2022-02-01,48,187,penalized_mean_shift_dynamic_programming
+cangas,Cangas del Narcea,2016-01-01,2002-08-01,2022-02-01,161,74,penalized_mean_shift_dynamic_programming
+cangas,Cangas del Narcea,2024-12-01,2022-04-01,2026-11-01,32,24,penalized_mean_shift_dynamic_programming
+castrillon,Castrillón-Salinas,2017-11-01,2015-01-01,2022-02-01,34,52,penalized_mean_shift_dynamic_programming
+castrillon,Castrillón-Salinas,2020-02-01,2015-01-01,2022-02-01,61,25,penalized_mean_shift_dynamic_programming
+gijon_argentina,Gijón-Avenida de Argentina,1997-05-01,1995-01-01,1999-05-01,28,25,penalized_mean_shift_dynamic_programming
+gijon_argentina,Gijón-Avenida de Argentina,2003-04-01,2001-03-01,2008-11-01,25,68,penalized_mean_shift_dynamic_programming
+gijon_argentina,Gijón-Avenida de Argentina,2005-05-01,2001-03-01,2008-11-01,50,43,penalized_mean_shift_dynamic_programming
+gijon_argentina,Gijón-Avenida de Argentina,2014-12-01,2009-01-01,2026-11-01,71,144,penalized_mean_shift_dynamic_programming
+gijon_argentina,Gijón-Avenida de Argentina,2020-11-01,2009-01-01,2026-11-01,142,73,penalized_mean_shift_dynamic_programming
+gijon_argentina,Gijón-Avenida de Argentina,2023-04-01,2009-01-01,2026-11-01,171,44,penalized_mean_shift_dynamic_programming
+gijon_barbara,Gijón-Santa Bárbara,2018-02-01,2015-11-01,2021-12-01,27,47,penalized_mean_shift_dynamic_programming
+gijon_castilla,Gijón-Avenida de Castilla,2003-12-01,2001-03-01,2008-10-01,33,59,penalized_mean_shift_dynamic_programming
+gijon_castilla,Gijón-Avenida de Castilla,2006-11-01,2001-03-01,2008-10-01,68,24,penalized_mean_shift_dynamic_programming
+gijon_castilla,Gijón-Avenida de Castilla,2024-03-01,2015-11-01,2026-11-01,100,33,penalized_mean_shift_dynamic_programming
+gijon_constitucion,Gijón-Avenida de la Constitución,1997-06-01,1995-01-01,1999-12-01,29,31,penalized_mean_shift_dynamic_programming
+gijon_constitucion,Gijón-Avenida de la Constitución,2004-04-01,2000-02-01,2016-02-01,50,143,penalized_mean_shift_dynamic_programming
+gijon_constitucion,Gijón-Avenida de la Constitución,2008-05-01,2000-02-01,2016-02-01,99,94,penalized_mean_shift_dynamic_programming
+gijon_constitucion,Gijón-Avenida de la Constitución,2020-11-01,2016-04-01,2026-11-01,55,73,penalized_mean_shift_dynamic_programming
+gijon_constitucion,Gijón-Avenida de la Constitución,2024-03-01,2016-04-01,2026-11-01,95,33,penalized_mean_shift_dynamic_programming
+gijon_montevil,Gijón-Montevil,2012-04-01,2010-01-01,2022-02-01,27,119,penalized_mean_shift_dynamic_programming
+gijon_montevil,Gijón-Montevil,2024-04-01,2022-04-01,2026-11-01,24,32,penalized_mean_shift_dynamic_programming
+langreo_merian,Langreo-Meriñán,2009-04-01,2007-01-01,2026-11-01,27,212,penalized_mean_shift_dynamic_programming
+langreo_merian,Langreo-Meriñán,2014-04-01,2007-01-01,2026-11-01,87,152,penalized_mean_shift_dynamic_programming
+langreo_merian,Langreo-Meriñán,2017-03-01,2007-01-01,2026-11-01,122,117,penalized_mean_shift_dynamic_programming
+langreo_merian,Langreo-Meriñán,2022-04-01,2007-01-01,2026-11-01,183,56,penalized_mean_shift_dynamic_programming
+langreo_sama,Langreo-Sama,2004-03-01,2000-05-01,2007-05-01,46,39,penalized_mean_shift_dynamic_programming
+langreo_sama,Langreo-Sama,2012-04-01,2009-03-01,2026-11-01,37,176,penalized_mean_shift_dynamic_programming
+langreo_sama,Langreo-Sama,2020-04-01,2009-03-01,2026-11-01,133,80,penalized_mean_shift_dynamic_programming
+mieres,Mieres-Jardines Juan XXIII,2007-03-01,2005-03-01,2020-11-01,24,165,penalized_mean_shift_dynamic_programming
+mieres,Mieres-Jardines Juan XXIII,2011-07-01,2005-03-01,2020-11-01,76,113,penalized_mean_shift_dynamic_programming
+mieres,Mieres-Jardines Juan XXIII,2014-01-01,2005-03-01,2020-11-01,106,83,penalized_mean_shift_dynamic_programming
+mieres,Mieres-Jardines Juan XXIII,2024-04-01,2022-04-01,2026-11-01,24,32,penalized_mean_shift_dynamic_programming
+oviedo_deportes,Oviedo-Palacio de los Deportes,2003-04-01,2000-04-01,2020-07-01,36,208,penalized_mean_shift_dynamic_programming
+oviedo_deportes,Oviedo-Palacio de los Deportes,2005-04-01,2000-04-01,2020-07-01,60,184,penalized_mean_shift_dynamic_programming
+oviedo_deportes,Oviedo-Palacio de los Deportes,2012-04-01,2000-04-01,2020-07-01,144,100,penalized_mean_shift_dynamic_programming
+oviedo_deportes,Oviedo-Palacio de los Deportes,2024-12-01,2020-09-01,2026-11-01,51,24,penalized_mean_shift_dynamic_programming
+oviedo_purificacion,Oviedo-Purificación Tomás,2004-09-01,2000-07-01,2022-02-01,50,210,penalized_mean_shift_dynamic_programming
+oviedo_purificacion,Oviedo-Purificación Tomás,2007-05-01,2000-07-01,2022-02-01,82,178,penalized_mean_shift_dynamic_programming
+oviedo_toros,Oviedo-Plaza de Toros,1997-05-01,1995-01-01,1999-06-01,28,26,penalized_mean_shift_dynamic_programming
+oviedo_toros,Oviedo-Plaza de Toros,2003-09-01,2000-04-01,2022-05-01,41,225,penalized_mean_shift_dynamic_programming
+oviedo_toros,Oviedo-Plaza de Toros,2005-09-01,2000-04-01,2022-05-01,65,201,penalized_mean_shift_dynamic_programming
+oviedo_toros,Oviedo-Plaza de Toros,2013-08-01,2000-04-01,2022-05-01,160,106,penalized_mean_shift_dynamic_programming
+oviedo_toros,Oviedo-Plaza de Toros,2024-12-01,2022-08-01,2026-11-01,28,24,penalized_mean_shift_dynamic_programming
+oviedo_trubia,Oviedo-Trubia,2005-08-01,2000-04-01,2016-05-01,64,130,penalized_mean_shift_dynamic_programming
+oviedo_trubia,Oviedo-Trubia,2008-03-01,2000-04-01,2016-05-01,95,99,penalized_mean_shift_dynamic_programming
+oviedo_trubia,Oviedo-Trubia,2020-01-01,2016-07-01,2022-02-01,42,26,penalized_mean_shift_dynamic_programming
+oviedo_trubia,Oviedo-Trubia,2024-04-01,2022-04-01,2026-11-01,24,32,penalized_mean_shift_dynamic_programming
+san_martin,San Martín del Rey Aurelio-Blimea,2008-03-01,2005-08-01,2018-11-01,31,129,penalized_mean_shift_dynamic_programming
+san_martin,San Martín del Rey Aurelio-Blimea,2014-07-01,2005-08-01,2018-11-01,107,53,penalized_mean_shift_dynamic_programming
+siero,Siero-Lugones Instituto,2002-05-01,2000-04-01,2010-06-01,25,98,penalized_mean_shift_dynamic_programming
+siero,Siero-Lugones Instituto,2006-07-01,2000-04-01,2010-06-01,75,48,penalized_mean_shift_dynamic_programming
+siero,Siero-Lugones Instituto,2008-07-01,2000-04-01,2010-06-01,99,24,penalized_mean_shift_dynamic_programming
+siero,Siero-Lugones Instituto,2013-03-01,2010-08-01,2017-10-01,31,56,penalized_mean_shift_dynamic_programming

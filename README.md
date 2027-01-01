@@ -101,7 +101,7 @@ npm run lint
 ## Data and Method Notes
 
 - Missing PM10 measurements remain missing; they are not imputed or replaced with zero.
-- Forecasts use walk-forward validation and station-specific models.
+- Forecasts use station-specific Random Forest and HistGradientBoosting models with walk-forward validation.
 - A model is selected only when it improves both MAE and RMSE versus the seasonal baseline.
 - Gijón Lauredal uses the seasonal baseline because its series is too short for the ML training minimum.
 - The map uses approximate reference locations, not verified sensor coordinates.
