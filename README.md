@@ -5,7 +5,8 @@ Air Quality Management is a PM10 air-quality dashboard for Asturias. It combines
 ## Features
 
 - Two-page dashboard:
-  - Interactive PM10 station map with three risk levels
+  - Interactive map of station areas within official concejo boundaries, colored by annual PM10 mean
+  - Draggable year timeline with automatic playback
   - Station detail page with history, forecasts, anomalies, trends, and related stations
 - Public OpenStreetMap tiles with no map API key
 - Responsive dark-blue interface
@@ -104,7 +105,8 @@ npm run lint
 - Forecasts use station-specific Random Forest and HistGradientBoosting models with walk-forward validation.
 - A model is selected only when it improves both MAE and RMSE versus the seasonal baseline.
 - Gijón Lauredal uses the seasonal baseline because its series is too short for the ML training minimum.
-- The map uses approximate reference locations, not verified sensor coordinates.
+- Map station coordinates are approximate reference locations, not verified sensor coordinates. Concejo boundaries come from the [Asturias GIS Concejos layer](https://sig.asturias.es/servicios/rest/services/Visor/CartografiaBase/MapServer/17), credited to IGN; its metadata notes 1:25,000 scale precision and that some boundary lines may be provisional.
+- Only concejos containing stations are colored. A single station uses its concejo boundary; concejos with multiple stations are subdivided into approximate nearest-station areas. Annual means use only observed monthly values.
 - Map tiles come from public OpenStreetMap servers and do not require an API key.
 - Correlations describe temporal associations and do not imply causation or geographic proximity.
 

@@ -9,6 +9,8 @@ import {
   LoaderCircle,
   Map,
   MapPin,
+  Pause,
+  Play,
   Wind,
 } from 'lucide-react'
 import './App.css'
@@ -59,6 +61,8 @@ function App() {
   const [stations, setStations] = useState<Station[]>([])
   const [selectedStation, setSelectedStation] = useState(DEFAULT_STATION)
   const [activePage, setActivePage] = useState<Page>('map')
+  const [selectedMapYear, setSelectedMapYear] = useState('')
+  const [mapPlaying, setMapPlaying] = useState(false)
   const [history, setHistory] = useState<HistoryRecord[]>([])
   const [forecasts, setForecasts] = useState<Forecast[]>([])
   const [metrics, setMetrics] = useState<Metric[]>([])
@@ -134,12 +138,64 @@ function App() {
       Object.fromEntries(
         Object.entries(dashboardData?.station_data ?? {}).map(([stationId, stationData]) => [
           stationId,
-          [...stationData.history].reverse().find((record) => record.pm10 != null)?.pm10 ?? null,
+          [...stationData.history].reverse().find(
+            (record): record is HistoryRecord & { pm10: number } => record.pm10 != null,
+          ) ?? null,
         ]),
       ),
     [dashboardData],
   )
+  const mapYears = useMemo(
+    () =>
+      [...new Set(
+        Object.values(dashboardData?.station_data ?? {}).flatMap(({ history: records }) =>
+          records
+            .filter((record) => record.pm10 != null)
+            .map((record) => record.date.slice(0, 4)),
+        ),
+      )].sort(),
+    [dashboardData],
+  )
+  const latestMapYear = mapYears.at(-1) ?? ''
+  const mapYear = selectedMapYear || latestMapYear
+  const mapYearIndex = Math.max(0, mapYears.indexOf(mapYear))
+  const mapPeriodLabel = `${mapYear} annual mean`
+  const periodPm10 = useMemo(
+    () =>
+      Object.fromEntries(
+        Object.entries(dashboardData?.station_data ?? {}).map(([stationId, stationData]) => {
+          const values = stationData.history
+            .filter((record) =>
+              record.pm10 != null
+              && record.date.slice(0, 4) === mapYear,
+            )
+            .map((record) => record.pm10)
+            .filter((value): value is number => value != null)
+          return [
+            stationId,
+            values.length ? values.reduce((total, value) => total + value, 0) / values.length : null,
+          ]
+        }),
+      ),
+    [dashboardData, mapYear],
+  )
+  const reportingStations = Object.values(periodPm10).filter((value) => value != null).length
+
+  useEffect(() => {
+    if (!mapPlaying || !mapYears.length) return
+    const timer = window.setInterval(() => {
+      const currentIndex = mapYears.indexOf(mapYear)
+      if (currentIndex >= mapYears.length - 1) {
+        setMapPlaying(false)
+        return
+      }
+      setSelectedMapYear(mapYears[currentIndex + 1])
+    }, 300)
+    return () => window.clearInterval(timer)
+  }, [mapPlaying, mapYear, mapYears])
+
   const openStation = useCallback((stationId: string) => {
+    setMapPlaying(false)
     setSelectedStation(stationId)
     loadStation(stationId)
     setActivePage('station')
@@ -169,7 +225,10 @@ function App() {
           <button className={`nav-item ${activePage === 'map' ? 'active' : ''}`} type="button" onClick={() => setActivePage('map')}>
             <Map size={17} /> Map
           </button>
-          <button className={`nav-item ${activePage === 'station' ? 'active' : ''}`} type="button" onClick={() => setActivePage('station')}>
+          <button className={`nav-item ${activePage === 'station' ? 'active' : ''}`} type="button" onClick={() => {
+            setMapPlaying(false)
+            setActivePage('station')
+          }}>
             <Activity size={17} /> Details
           </button>
         </nav>
@@ -177,14 +236,14 @@ function App() {
 
       <main className="main-content">
 
-        <div className="page-content">
+        <div className={`page-content ${activePage === 'map' ? 'map-page-content' : ''}`}>
           {activePage === 'map' ? (
             <>
               <section className="page-heading map-page-heading">
                 <div>
                   <div className="eyebrow"><span className="eyebrow-line" /> AIR QUALITY STATIONS MAP</div>
                   <h1>Explore the <span className="heading-period">PM10 monitoring stations in Asturias.</span></h1>
-                  <p className="page-subtitle">Select a station to open its history, forecasts, anomalies and trends.</p>
+                  <p className="page-subtitle">Explore annual PM10 by concejo. Areas with multiple stations are divided by nearest station.</p>
                 </div>
               </section>
 
@@ -193,15 +252,62 @@ function App() {
                   <StationMap
                     stations={stations}
                     selectedStation={selectedStation}
+                    periodPm10={periodPm10}
+                    periodLabel={mapPeriodLabel}
                     latestPm10={latestPm10}
                     onSelectStation={openStation}
                   />
                 </Suspense>
-                <div className="map-legend" role="note" aria-label="Indicative PM10 risk levels">
-                  <strong>PM10 risk levels</strong>
-                  <span><i className="legend-low" /> Low risk · ≤ 20 µg/m³</span>
-                  <span><i className="legend-moderate" /> Moderate risk · 21–35 µg/m³</span>
-                  <span><i className="legend-high" /> High risk · &gt; 35 µg/m³</span>
+                <div className="map-timeline" role="group" aria-label="Annual map timeline">
+                  <button
+                    className="map-play-button"
+                    type="button"
+                    disabled={!mapYears.length}
+                    onClick={() => {
+                      if (mapPlaying) {
+                        setMapPlaying(false)
+                      } else if (mapYears.length) {
+                        setSelectedMapYear(mapYears[0])
+                        setMapPlaying(true)
+                      }
+                    }}
+                    aria-label={mapPlaying ? 'Pause map timeline' : 'Play map timeline from the first year'}
+                    title={mapPlaying ? 'Pause timeline' : 'Play from first year'}
+                  >
+                    {mapPlaying ? <Pause size={16} fill="currentColor" /> : <Play size={16} fill="currentColor" />}
+                  </button>
+                  <div className="map-timeline-content">
+                    <div className="map-timeline-heading">
+                      <strong>{mapPeriodLabel}</strong>
+                      <span>{reportingStations} of {stations.length} stations reporting</span>
+                    </div>
+                    <input
+                      className="map-timeline-slider"
+                      type="range"
+                      min={0}
+                      max={Math.max(0, mapYears.length - 1)}
+                      step={1}
+                      value={mapYearIndex}
+                      disabled={!mapYears.length}
+                      aria-label="Select map year"
+                      aria-valuetext={`${mapYear} annual mean`}
+                      onChange={(event) => {
+                        setMapPlaying(false)
+                        setSelectedMapYear(mapYears[Number(event.target.value)] ?? latestMapYear)
+                      }}
+                    />
+                    <div className="map-timeline-years" aria-hidden="true">
+                      <span>{mapYears[0] ?? '—'}</span>
+                      <span>{latestMapYear || '—'}</span>
+                    </div>
+                  </div>
+                </div>
+                <div className="map-legend" role="note" aria-label="PM10 levels for selected period">
+                  <strong>PM10 · µg/m³</strong>
+                  <span><i className="legend-low" /> Low · ≤ 20</span>
+                  <span><i className="legend-moderate" /> Moderate · 21–35</span>
+                  <span><i className="legend-high" /> High · &gt; 35</span>
+                  <span><i className="legend-missing" /> No measurement</span>
                 </div>
               </div>
             </>
