@@ -220,7 +220,14 @@ function App() {
           </span>
         </button>
 
-        <div className="nav-caption">DASHBOARD</div>
+        {activePage === 'map' && (
+          <section className="sidebar-map-intro" aria-label="Map overview">
+            <h1>Explore the <span>PM10 monitoring stations in Asturias.</span></h1>
+            <p>Discover how 20 active stations track data across the region through the last decades.</p>
+          </section>
+        )}
+
+        <div className="nav-caption">PAGES</div>
         <nav className="main-nav" aria-label="Primary navigation">
           <button className={`nav-item ${activePage === 'map' ? 'active' : ''}`} type="button" onClick={() => setActivePage('map')}>
             <Map size={17} /> Map
@@ -239,14 +246,6 @@ function App() {
         <div className={`page-content ${activePage === 'map' ? 'map-page-content' : ''}`}>
           {activePage === 'map' ? (
             <>
-              <section className="page-heading map-page-heading">
-                <div>
-                  <div className="eyebrow"><span className="eyebrow-line" /> AIR QUALITY STATIONS MAP</div>
-                  <h1>Explore the <span className="heading-period">PM10 monitoring stations in Asturias.</span></h1>
-                  <p className="page-subtitle">Explore annual PM10 by concejo. Areas with multiple stations are divided by nearest station.</p>
-                </div>
-              </section>
-
               <div className="map-viewport">
                 <Suspense fallback={<div className="chart-empty"><LoaderCircle className="spin" /></div>}>
                   <StationMap
@@ -278,7 +277,7 @@ function App() {
                   </button>
                   <div className="map-timeline-content">
                     <div className="map-timeline-heading">
-                      <strong>{mapPeriodLabel}</strong>
+                      <strong>{mapYear}</strong>
                       <span>{reportingStations} of {stations.length} stations reporting</span>
                     </div>
                     <input
@@ -290,7 +289,7 @@ function App() {
                       value={mapYearIndex}
                       disabled={!mapYears.length}
                       aria-label="Select map year"
-                      aria-valuetext={`${mapYear} annual mean`}
+                      aria-valuetext={mapYear}
                       onChange={(event) => {
                         setMapPlaying(false)
                         setSelectedMapYear(mapYears[Number(event.target.value)] ?? latestMapYear)
@@ -302,12 +301,23 @@ function App() {
                     </div>
                   </div>
                 </div>
-                <div className="map-legend" role="note" aria-label="PM10 levels for selected period">
-                  <strong>PM10 · µg/m³</strong>
-                  <span><i className="legend-low" /> Low · ≤ 20</span>
-                  <span><i className="legend-moderate" /> Moderate · 21–35</span>
-                  <span><i className="legend-high" /> High · &gt; 35</span>
-                  <span><i className="legend-missing" /> No measurement</span>
+                <div className="map-legend" role="note" aria-label="PM10 concentration in micrograms per cubic meter">
+                  <div className="map-legend-heading">
+                    <strong>PM10 concentration</strong>
+                    <span>µg/m³</span>
+                  </div>
+                  <div className="map-legend-range">
+                    <i className="legend-low" /><span>Low</span><strong>≤ 20</strong>
+                  </div>
+                  <div className="map-legend-range">
+                    <i className="legend-moderate" /><span>Moderate</span><strong>21–35</strong>
+                  </div>
+                  <div className="map-legend-range">
+                    <i className="legend-high" /><span>High</span><strong>&gt; 35</strong>
+                  </div>
+                  <div className="map-legend-range">
+                    <i className="legend-missing" /><span>No measurement</span><strong>—</strong>
+                  </div>
                 </div>
               </div>
             </>

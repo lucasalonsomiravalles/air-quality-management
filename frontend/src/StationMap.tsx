@@ -23,23 +23,31 @@ const pm10Color = (value: number | null) => {
   return '#fb7185'
 }
 
-const stationBounds: [[number, number], [number, number]] = [
-  [
-    Math.min(...stationLocations.map(({ latitude }) => latitude)),
-    Math.min(...stationLocations.map(({ longitude }) => longitude)),
-  ],
-  [
-    Math.max(...stationLocations.map(({ latitude }) => latitude)),
-    Math.max(...stationLocations.map(({ longitude }) => longitude)),
-  ],
-]
-
-function FitStationBounds() {
+function FitStationBounds({ regions }: { regions: StationRegion[] }) {
   const map = useMap()
 
   useEffect(() => {
-    map.fitBounds(stationBounds, { padding: [28, 28] })
-  }, [map])
+    if (!regions.length) return
+    const coordinates = regions.flatMap(({ positions }) => positions.flat(2))
+    const bounds = coordinates.reduce(
+      (current, [latitude, longitude]) => ({
+        south: Math.min(current.south, latitude),
+        west: Math.min(current.west, longitude),
+        north: Math.max(current.north, latitude),
+        east: Math.max(current.east, longitude),
+      }),
+      {
+        south: Number.POSITIVE_INFINITY,
+        west: Number.POSITIVE_INFINITY,
+        north: Number.NEGATIVE_INFINITY,
+        east: Number.NEGATIVE_INFINITY,
+      },
+    )
+    map.fitBounds(
+      [[bounds.south, bounds.west], [bounds.north, bounds.east]],
+      { paddingTopLeft: [48, 48], paddingBottomRight: [300, 48] },
+    )
+  }, [map, regions])
 
   return null
 }
@@ -87,7 +95,7 @@ function StationMap({
   return (
     <div className="station-map-frame">
       <MapContainer scrollWheelZoom={false} className="station-map">
-        <FitStationBounds />
+        <FitStationBounds regions={regions} />
         <TileLayer
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · Boundaries: <a href="https://sig.asturias.es/servicios/rest/services/Visor/CartografiaBase/MapServer/17">Asturias GIS / IGN</a>'
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
